@@ -5,7 +5,7 @@ async function main() {
 
     // -------- ВОТ ТУТ НАСТРАИВАТЬ ФАЙЛ ИЗ КОТОРОГО ТЯНЕТ ДАННЫЕ ДЛЯ ПАРСА ----------------
     // -------------------------------------------------------------------------------------
-    const data = await fs.readFile('src/data/unparsed_initial.txt', 'utf-8');
+    const data = await fs.readFile('src/data/ipads.txt', 'utf-8');
     // -------------------------------------------------------------------------------------
     // -------------------------------------------------------------------------------------
 
@@ -24,7 +24,7 @@ async function main() {
     await fs.writeFile(
         'src/output/parsed.json',
         JSON.stringify(parsed, null, 2),
-        {encoding: 'utf-8', flag: 'w'}
+        { encoding: 'utf-8', flag: 'w' }
     );
 
     await fs.writeFile(

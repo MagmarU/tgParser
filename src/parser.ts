@@ -17,12 +17,23 @@ export type ParseResult = {
     unparsed: string[];
 };
 
+const PRICE_REGEX = /\b(?:\d[\s.,]?){4,}\d\b/i;
+const MODEL_REGEX = /(13|14|15|16|17)/i;
+const SERIES_REGEX = /(E|Pro\s+Max|Pro|Max|Air|Mini|Plus|SE[23]?)/i;
+const STORAGE_REGEX = /(\b(64|128|256|512)\b)/i;
+const COLOR_REGEX = '';
+
+const FLAG_REGEX = /(?:\p{Regional_Indicator}{2})/gu;
 const PRICE_FROM_END_REGEX = /([\d.,]+)\s*$/;
+
+const EMOJI_JUNK_REGEX = /([\p{Emoji_Presentation}\p{Extended_Pictographic}])/gu;
+
 const COUNTRY_FLAG_REGEX = /(?:[\uD83C][\uDDE6-\uDDFF]){2}/g;
-const SIM_KEYWORDS = /\b(e?sim|1sim\+e?sim|2sim|dual|physical|nano|1sim|e-sim|E-sim)\b/i;
+const SIM_KEYWORDS = /\b(e?sim|1sim\+e?sim|2sim|2 sim|dual|physical|nano|1sim|e-sim|E-sim)\b/i;
 const CONDITION_KEYWORDS = /\b(CPO|ASIS|Refurbished|New|BH\s?\d+%|б\/у|новый|как новый)\b/i;
 // const UNIVERSAL_REGEX = /^(\d+)(?:\s+(Pro\s+Max|Pro|Max|Air|Mini|Plus|SE[23]?))?\s+([\dA-Z]+(?:\s?[GT]B)?)\s+(.+?)([\d.,]+)$/i;
-const UNIVERSAL_REGEX = /^(\d+)(?:\s+(Pro\s+Max|Pro|Max|Air|Mini|Plus|SE[23]?))?\s+([\dA-Z]+(?:\s?[GT]B)?)\s+(.+)$/i;
+const UNIVERSAL_REGEX = /^(\d+[A-Z]?)(?:\s+(Pro\s+Max|Pro|Max|Air|Mini|Plus|SE[23]?))?\s+([\dA-Z]+(?:\s?[GT]B)?)\s+(.+)$/i;
+// const UNIVERSAL_REGEX = /^(\d+[A-Z]?)(?:(Pro\s+Max|Pro|Max|Air|Mini|Plus|SE[23]?))?\s+([\dA-Z]+(?:\s?[GT]B)?)\s+(.+)$/i;
 
 // export function parseLine(line: string): ParsedItem | null {
 //     // const cleanLine = line.replace(/[-🚖🏎️]/g, "").trim();
@@ -68,21 +79,38 @@ const UNIVERSAL_REGEX = /^(\d+)(?:\s+(Pro\s+Max|Pro|Max|Air|Mini|Plus|SE[23]?))?
 //     return null;
 // }
 
+
+function removeJunkEmoji(str: string) {
+    const flags = str.match(COUNTRY_FLAG_REGEX) || [];
+
+    // Удаляем ВСЕ emoji
+    let cleaned = str.replace(EMOJI_JUNK_REGEX, "");
+
+    // Возвращаем флаги обратно (если удалились пробелы — можно доклеить аккуратно)
+
+    console.log('ОЧИЩЕННАЯ ОТ МУСОРНЫХ', cleaned);
+    return {
+        original: cleaned.trim(),
+        flags: flags,
+    };
+    // return cleaned.trim();
+}
+
 export function parseLine(line: string): ParsedItem | null {
-    const cleanLine = line.trim();
+    const clearLineArr = removeJunkEmoji(line);
+    const cleanLine = clearLineArr.original;
+    // const cleanLine = removeJunkEmoji(line);
     if (!cleanLine) return null;
 
-    // 1. Сначала находим цену — она всегда последняя цифра в строке
     const priceMatch = cleanLine.match(PRICE_FROM_END_REGEX);
     if (!priceMatch) return null;
 
     const priceRaw = priceMatch[1];
     const price = Number(priceRaw?.replace(/[^\d]/g, "")) || undefined;
 
-    // 2. Убираем цену и всё после неё (включая флаги, eSIM и т.д.)
-    const lineWithoutPrice = cleanLine.slice(0, priceMatch.index).trim();
+    const lineWithoutPrice = cleanLine.slice(0, priceMatch.index).replace('Apple iPhone', '').trim();
+    console.log(lineWithoutPrice)
 
-    // 3. Теперь парсим то, что осталось: модель, storage, цвет и т.д.
     const match = lineWithoutPrice.match(UNIVERSAL_REGEX);
     if (!match) return null;
 
@@ -115,18 +143,35 @@ export function parseLine(line: string): ParsedItem | null {
 
     const words = color?.split(/\s+/).filter(Boolean);
     if (!words) return null;
-    if (words.length > 5) color = words.slice(0, 4).join(" ");
 
+    let price_parse: number | undefined = undefined;
+
+    if (words.length >= 2) {
+        for (let word of words) {
+            if (!Number.isNaN(word)) {
+                price_parse = Number(word);
+            } else {
+                console.log(word)
+            }
+        }
+        let colors: string[] = words.filter(w => isNaN(Number(w)));
+        color = colors.join(' ');
+    }
+    if (words.length > 5) {
+        color = words.slice(0, 4).join(" ")
+    };
+
+    console.log(price_parse, price, line);
     return {
         original: line,
         model: `iPhone ${modelNumber}`,
         ...(series && { series }),
         storage,
         ...(color && { color }),
-        ...(flags.length > 0 && { countryflag: flags }),
+        ...(flags.length > 0 ? { countryflag: flags } : { countryflag: clearLineArr.flags }),
         ...(dualSimInfo && { dualSimInfo }),
         ...(condition && { condition }),
-        ...(price && { price }),
+        ...(price ? { price } : { price_parse }),
     };
 }
 
