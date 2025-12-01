@@ -12,7 +12,6 @@ async function main() {
 
 
     const lines = data.split(/\r?\n/).filter(Boolean);
-    console.log( lines )
 
     const { parsed, unparsed } = parseAll(lines);
 
@@ -34,7 +33,7 @@ async function main() {
         'utf-8'
     );
 
-    console.log("Unparsed lines:", unparsed);
+    // console.log("Unparsed lines:", unparsed);
 
 }
 
