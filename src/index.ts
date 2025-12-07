@@ -1,11 +1,11 @@
 import fs from 'fs/promises';
-import { parseAll, ParsedItem } from './parser';
+import { parseAll } from './parser';
 
 async function main() {
 
     // -------- ВОТ ТУТ НАСТРАИВАТЬ ФАЙЛ ИЗ КОТОРОГО ТЯНЕТ ДАННЫЕ ДЛЯ ПАРСА ----------------
     // -------------------------------------------------------------------------------------
-    const data = await fs.readFile('src/data/ipads.txt', 'utf-8');
+    const data = await fs.readFile('src/data/test_data.txt', 'utf-8');
     // -------------------------------------------------------------------------------------
     // -------------------------------------------------------------------------------------
 
@@ -13,13 +13,19 @@ async function main() {
 
     const lines = data.split(/\r?\n/).filter(Boolean);
 
-    const { parsed, unparsed } = parseAll(lines);
+    const { parsed, unparsed, parsed_originals } = parseAll(lines);
 
     // parsed.forEach((item: ParsedItem) => {
     //     console.log(item);
     // });
     console.log('Распарсил: ', parsed.length);
     console.log('Не распарсил: ', unparsed.length);
+
+    await fs.writeFile(
+        'src/output/parsed_originals.txt',
+        parsed_originals.join('\n'),
+        'utf-8'
+    )
 
     await fs.writeFile(
         'src/output/parsed.json',

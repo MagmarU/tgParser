@@ -1,0 +1,565 @@
+14 256 Midnight - 48000🇦🇪🇮🇳
+14 256 Blue - 48000🇦🇪🇮🇳
+14 256 Yellow - 44500🇪🇺
+14 256 Red - 44500🇪🇺
+14 512 Midnight - 51000🇧🇷
+14 512 Starlight - 52000🇯🇵🇧🇷
+14 512 Blue - 52000🇯🇵🇬🇪
+14 512 Purple - 52000🇪🇺🇸🇬
+14 512 Yellow - 51000🇦🇷
+14 512 Red - 51000🇯🇵🇦🇪
+14 Plus 128 Starlight - 48000🇨🇦
+14 Plus 128 Blue - 52000🇪🇺
+14 Plus 128 Purple - 48500🇨🇦
+14 Plus 128 Purple - 49000🇪🇺
+14 Plus 128 Yellow - 48000🇪🇺
+14 Plus 256 Midnight - 57000🇪🇺
+14 Plus 256 Starlight - 56000🇨🇦
+14 Plus 256 Blue - 58000🇪🇺🇦🇪
+14 Plus 256 Purple - 58000🇪🇺🇦🇷
+14 Plus 256 Yellow - 54000🇦🇷
+14 Plus 256 Red - 54000🇪🇺
+14 Plus 512 Midnight - 62000🇪🇺🇦🇪
+14 Plus 512 Starlight - 62000🇨🇦🇪🇺
+14 Plus 512 Blue - 62000🇪🇺🇦🇪
+14 Plus 512 Purple - 59000🇦🇷🇪🇺
+14 Plus 512 Yellow - 55000🇪🇺
+14 Plus 512 Red - 56000🇪🇺
+15 128 Green - 45000🇮🇳
+15 256 Green - 55000🇮🇳
+15 256 Green - 56000🇦🇪
+15 512 Blue - 64000🇨🇦
+15 512 Green - 64000🇨🇦
+15 512 Pink - 67000🇨🇦
+15 512 Yellow - 64000🇨🇦
+15 Plus 128 Black - 53000🇮🇳
+15 Plus 128 Blue - 51000🇮🇳
+15 Plus 128 Green - 51000🇮🇳🇧🇷
+15 Plus 256 Black - 66000🇦🇪
+15 Plus 256 Blue - 64500🇮🇳
+15 Plus 256 Pink - 63000🇮🇳
+15 Plus 512 Blue - 70000🇧🇷🇦🇪
+15 Plus 512 Green - 67000🇧🇷
+15 Plus 512 Pink - 72000🇧🇷
+15 Plus 512 Yellow - 70000🇧🇷
+15 Pro 1Tb Black - 103000🇦🇪
+15 Pro 1Tb White - 103000🇦🇪
+15 Pro 1Tb Blue - 102000🇦🇪
+15 Pro 1Tb Natural - 103000🇦🇪
+16 128 White - 53000🇮🇳
+16 128 Pink - 53000🇮🇳
+16 256 Ultramarine - 61000🇮🇳
+16 Plus 256 White - 72000🇨🇳
+16 Pro 512 White - 106000🇸🇦
+13 128 Midnight -    36000🇮🇳.
+13 128 Starlight -    36000🇮🇳.
+13 128 Blue -            35500🇮🇳.
+14 128 Blue -            38500🇮🇳.
+14 128 Black -          39000🇮🇳.
+15 128 Blue -             44000🇮🇳.
+15 128 Green -          43000🇮🇳.
+15 128 Black -           44500🇮🇳.
+15 128 Pink -             43800🇮🇳.
+15 256 Black -           55000🇮🇳.
+15 256 Blue -             55000🇮🇳.
+15 256 Green -          54000🇮🇳.
+15 256 Pink -              55000🇮🇳.
+16E 128 Silver -           46000🇮🇳.
+16E 256 Black -          56000🇮🇳.
+16E 256 Silver -          55000🇮🇳.
+16 128 Black -              51000🇮🇳.
+16 128 Pink -                51000🇮🇳.
+16 128 White -             51000🇮🇳.
+16 128 Teal -                50700🇮🇳.
+16 128 Ultramarine -   51000🇮🇳.
+16 256 Pink -                60000🇮🇳.
+16 256 Teal -                 60000🇮🇳.
+16 256 Ultramarine -   60000🇮🇳.
+17 256 Black -       71500🇮🇳1SIM.
+17 256 Black -      68500🇯🇵eSIM.
+17 256 Lavander -69000🇯🇵eSIM.
+17 256 Blue -          70500🇮🇳1SIM.
+17 256 Blue -         68000🇯🇵eSIM.
+17 256 Sage -         71500🇮🇳1SIM.
+17 256 Sage -        69000🇯🇵eSIM.
+17 256 White -       70500🇮🇳1SIM.
+17 256 White -       67500🇯🇵eSIM.
+17 512 Black -        94500🇮🇳1SIM.
+17 512 Blue -          94000🇮🇳1SIM.
+17 512 White -        94000🇮🇳1SIM.
+17 Air 256 Blue -      70000🇺🇸eSIM.
+17 Air 512 Gold -       80500🇺🇸eSIM.
+17 Air 512 Black -     82500🇺🇸eSIM.
+17 Air 1TB Gold -      93000🇯🇵eSIM.
+16 Plus 128 Black 🇺🇸 E-sim актив (точки на задней крышке) — 51000
+16 Plus 128 Black 🇺🇸 E-sim актив — 53000
+16 Pro 128 Black 🇰🇷 актив — 80000
+16 Pro 128 White 🇰🇷 актив — 76000
+16 Pro 128 Natural 🇰🇷 актив — 81000
+16 Pro 128 Desert 🇰🇷 актив — 79000
+16 Pro Max 256 Black 🇰🇷 актив — 97000
+16 Pro Max 256 White 🇰🇷 актив — 96000
+16 Pro Max 256 White 🇰🇷 — 97500
+16 Pro Max 256 Natural 🇰🇷 актив — 97000
+16 Pro Max 256 Desert 🇰🇷 актив — 94000
+16 Pro Max 256 Desert 🇰🇷 — 95500
+16 Pro Max 512 Black 🇰🇷🇦🇺 — 110500
+16 Pro Max 512 Desert 🇰🇷🇦🇺 — 108000
+16 Pro Max 1Tb Black 🇺🇸 E-sim актив — 110000
+16 Pro Max 1Tb Black 🇯🇵 — 126000
+16 Pro Max 1Tb Desert 🇰🇷 актив — 123000
+17 Pro 256 Silver 🇰🇷  — 101500
+17 Pro 256 Orange 🇰🇷🇪🇺 — 101500
+17 Pro 512 Silver 🇰🇷 — 134000
+17 Pro 512 Orange 🇰🇷 — 118000
+17 Pro Max 256 Blue 🇪🇺 — 111400
+17 Pro Max 256 Silver 🇪🇺 — 112000
+17 Pro Max 1Tb Orange 🇰🇷🇭🇰 — 166000
+17 Pro Max 2Tb Blue 🇰🇷(мятая 📦)  — 179000
+17 Pro Max 2Tb Blue 🇰🇷🇭🇰 — 181000
+13 128GB Midnight 🇮🇳 35700
+13 128GB Starlight 🇮🇳 35500
+13 128GB Blue 🇮🇳 35600
+13 Pro 128GB Graphite 🇯🇵 66000
+13 Pro Max 128GB Gold 🇯🇵 69900
+13 Pro Max 128GB Silver 🇯🇵 69900
+14 128GB Midnight 2Sim 🇨🇳 37700
+14 128GB Purple 2Sim 🇨🇳 37800
+14 128GB Midnight 🇮🇳 37900
+14 128GB Starlight 🇮🇳 39600
+14 128GB Blue 🇮🇳 37000
+14 128GB Red 🇮🇳 36700
+14 128GB Yellow 🇮🇳 37700
+14 256GB Midnight 🇮🇳 46700
+14 256GB Blue 🇮🇳 47200
+14 512GB Midnight 🇮🇳 48200
+14 512GB Starlight 🇮🇳 51000
+14 512GB Blue 🇮🇳 46200
+14 512GB Purple 🇮🇳 48200
+14 512GB Red 🇮🇳 45600
+14 512GB Yellow 🇮🇳 44400
+14 Plus 128GB Yellow 🇮🇳 42300
+14 Plus 256GB Red 🇦🇪 46700
+14 Plus 256GB Yellow 🇮🇳 52100
+14 Plus 512GB Starlight 🇮🇳 57400
+14 Plus 512GB Red 🇮🇳 50300
+14 Plus 512GB Yellow 🇮🇳 49800
+14 Pro Max 256GB Space Black 🇦🇪🇪🇺 83700
+15 128GB Black 🇺🇸 42000
+15 512GB Black 🇺🇸 58500
+15 128GB Black 🇮🇳 43700 🚛
+15 128GB Black 🇮🇳 43700
+15 128GB Blue 🇮🇳 43200
+15 128GB Pink 🇮🇳 43200
+15 128GB Green 🇮🇳 43300
+15 256GB Black 🇮🇳 55000
+15 256GB Blue 🇮🇳 55400 🚛
+15 256GB Blue 🇮🇳 55400
+15 256GB Pink 🇮🇳 54700
+15 256GB Green 🇮🇳 53900
+15 512GB Blue 🇮🇳 64500
+15 512GB Green 🇮🇳 61500
+15 512GB Pink 🇮🇳 64500
+15 512GB Yellow 🇦🇪🇪🇺 60500
+15 Plus 128GB Black 🇮🇳 47500
+15 Plus 128GB Blue 🇮🇳 47200
+15 Plus 128GB Green 🇮🇳 46700
+15 Plus 128GB Pink 🇮🇳 50500
+15 Plus 128GB Yellow 🇮🇳 49300
+15 Plus 256GB Black 🇮🇳 65500 🚛
+15 Plus 256GB Blue 🇮🇳 65000
+15 Plus 256GB Green 🇮🇳 61500
+15 Plus 256GB Green 🇮🇳 61500 🚛
+15 Plus 256GB Pink 🇮🇳 62000
+15 Plus 512GB Black 🇮🇳 67500
+15 Plus 512GB Blue 🇮🇳 65000
+15 Plus 512GB Green 🇦🇪 64900
+15 Plus 512GB Green 🇦🇪 64900 🚛
+15 Plus 512GB Pink 🇮🇳 65900
+15 Pro 128GB Black 🇦🇪 79500
+15 Pro 512GB White 🇦🇪🇪🇺 98500
+15 Pro 1TB Natural 🇦🇪🇪🇺 97500
+15 Pro Max 256GB Natural 🇦🇪🇪🇺 90900
+15 Pro Max 512GB Natural 🇰🇷 103000
+15 Pro Max 1TB Blue 🇦🇪🇪🇺 118600
+15 Pro Max 1TB Black 🇦🇪🇪🇺 119100
+16e 128GB Black 🇺🇸 40000
+16e 128GB Black 🇮🇳 47500
+16e 128GB White 🇮🇳 44500
+16e 128GB White 🇮🇳 44500 🚛
+16e 256GB White 🇮🇳 ACT 48500
+16e 256GB Black 🇮🇳 54500
+16e 256GB White 🇮🇳 54800
+16e 512GB Black 🇮🇳 54900
+16e 512GB White 🇮🇳 54100
+16e 512GB White 🇮🇳 54100 🚛
+16 128GB Black 🇮🇳 50800
+16 128GB Pink 🇮🇳 50400
+16 128GB White 🇮🇳 50800
+16 128GB Teal 🇮🇳 50400
+16 128GB Ultramarine 🇮🇳 52000
+16 256GB Black 🇮🇳 59500
+16 256GB Pink 🇮🇳 58600
+16 256GB Teal 🇮🇳 58300
+16 256GB Ultramarine 🇮🇳 58400
+16 256GB White 🇮🇳 60500
+16 256GB White 🇮🇳 60500 🚛
+16 512GB Black 🇮🇳 78000
+16 512GB Pink 🇮🇳 78000
+16 512GB Teal 🇮🇳 76500
+16 512GB White 🇮🇳 77000
+16 Plus 128GB Black 🇮🇳 57000
+16 Plus 128GB Pink 🇮🇳 55300
+16 Plus 128GB Teal 🇮🇳 54900
+16 Plus 128GB Ultramarine 🇮🇳 54500
+16 Plus 128GB White 🇮🇳 55500
+16 Plus 256GB Pink 🇮🇳 75500
+16 Plus 256GB Teal 🇮🇳 75500
+16 Plus 512GB Black 🇮🇳 79500
+16 Plus 512GB Pink 🇮🇳 76500
+16 Plus 512GB Teal 🇯🇵 79000
+16 Plus 512GB Ultramarine 🇮🇳 78500
+16 Plus 512GB White 🇦🇪 78500
+16 Pro 128GB Black 🇺🇸 76500 🚛
+16 Pro 128GB Black 2Sim 🇨🇳 69300
+16 Pro 128GB Desert 2Sim 🇨🇳 69300
+16 Pro 128GB Natural 2Sim 🇨🇳 69300
+16 Pro 128GB White 2Sim 🇨🇳 69300
+16 Pro 128GB Black 🇮🇳 89500
+16 Pro 128GB Desert 🇮🇳 80200
+16 Pro 128GB Natural 🇮🇳 89500
+16 Pro 128GB White 🇮🇳 75700
+16 Pro 256GB Black 🇺🇸 93500
+16 Pro 256GB Black 🇮🇳 95900
+16 Pro 256GB Black 🇮🇳 95900 🚛
+16 Pro 256GB Desert 🇮🇳 93900
+16 Pro 256GB Desert 🇮🇳 93900 🚛
+16 Pro 256GB Natural 🇮🇳 95900
+16 Pro 256GB Natural 🇮🇳 95900 🚛
+16 Pro 256GB White 🇮🇳 102000
+16 Pro 512GB Desert 🇮🇳 108000
+16 Pro 512GB Desert 🇮🇳 108000 🚛
+16 Pro 512GB White  🇮🇳 100600
+16 Pro 1TB Black 🇦🇪 121500 🚛
+16 Pro 1TB Desert 🇦🇪 114200
+16 Pro 1TB Natural 🇦🇪 114200
+16 Pro 1TB White 🇦🇪 108300
+16 Pro 1TB Desert 2sim 🇭🇰 112500
+16 Pro Max 256GB Black 🇺🇸 94500
+16 Pro Max 256GB White 🇺🇸 89500
+16 Pro Max 256GB Black 🇨🇳 2Sim  91700
+16 Pro Max 256GB Desert 🇨🇳 2Sim 90500
+16 Pro Max 256GB Natural 🇨🇳 2Sim 93200
+16 Pro Max 256GB White 🇨🇳 2Sim 91700
+16 Pro Max 256GB Desert 🇮🇳 91200
+16 Pro Max 256GB Natural 🇮🇳 100500
+16 Pro Max 256GB White 🇮🇳 94400
+16 Pro Max 512GB Black 🇺🇸 106500 🚛
+16 Pro Max 512GB Desert 🇺🇸 103500
+16 Pro Max 512GB Black 2Sim 🇭🇰 103400
+16 Pro Max 512GB Desert 🇮🇳 104000
+16 Pro Max 512GB Natural 🇮🇳 109800 🚛
+16 Pro Max 1TB Natural 🇺🇸 119500
+16 Pro Max 1Tb Black 🇭🇰 2sim 124500
+16 Pro Max 1TB Black 🇮🇳 122500
+16 Pro Max 1TB Desert 🇮🇳 122500
+16 Pro Max 1TB White 🇮🇳 131900
+17 256GB Black 🇯🇵 68000
+17 256GB Blue 🇯🇵 67500
+17 256GB White 🇯🇵 68000
+17 256GB White 🇯🇵 68000 🚛
+17 256GB Lavender 🇯🇵 70000
+17 256GB Sage 🇯🇵 70500
+17 256GB Black 🇮🇳 73500
+17 256GB Blue 🇮🇳 69700
+17 256GB White 🇮🇳 69900
+17 256GB Lavender 🇮🇳 72100
+17 256GB Sage 🇮🇳 73000
+17 512GB Black 🇮🇳 92000
+17 512GB White 🇮🇳 92500
+17 512GB Sage 1Sim+eSim 🇮🇳 96000
+17 Air 256GB Black 🇯🇵 72100
+17 Air 256GB Blue 🇯🇵 69100
+17 Air 256GB White 🇯🇵 73000
+17 Air 256GB Gold 🇯🇵 69900
+17 Air 512GB White 🇯🇵 88500
+17 Air 512GB Gold 🇯🇵 80000
+17 Air 1TB Blue 🇯🇵 95000
+17 Air 1TB Gold 🇯🇵 96600
+17 Pro 256GB Blue 🇯🇵 88000
+17 Pro 256GB Blue 🇯🇵 88000 🚛
+17 Pro 256GB Orange 🇯🇵 87200
+17 Pro 256GB Silver 🇯🇵 88800
+17 Pro 256GB Silver 🇯🇵 88800 🚛
+17 Pro 256GB Blue 2Sim 🇨🇳 103500 🚛
+17 Pro 256GB Orange 2Sim 🇨🇳 99200
+17 Pro 256GB Orange 2Sim 🇨🇳 99200
+17 Pro 256GB Silver 2Sim 🇨🇳 103500 🚛
+17 Pro 256GB Blue 🇭🇰 100200
+17 Pro 256GB Orange 🇭🇰 99400
+17 Pro 256GB Silver 🇭🇰 98500
+17 Pro 256GB Silver 🇭🇰 98500 🚛
+17 Pro 512GB Blue 🇯🇵 105500
+17 Pro 512GB Orange 🇯🇵 102500
+17 Pro 512GB Silver 🇯🇵 108000 🚛
+17 Pro 512GB Silver 🇯🇵 108000
+17 Pro 512GB Blue 🇭🇰 123000
+17 Pro 512GB Orange 🇭🇰 115000
+17 Pro 512GB Silver 🇭🇰 137000
+17 Pro 1TB Blue 🇯🇵 117800
+17 Pro 1TB Orange 🇯🇵 120500
+17 Pro 1TB Silver 🇯🇵 129000
+17 Pro 1TB Blue 🇭🇰 145000
+17 Pro 1TB Orange 🇭🇰 131500
+17 Pro 1TB Silver 🇭🇰 143000
+17 Pro Max 256GB Blue 🇯🇵 94500
+17 Pro Max 256GB Orange 🇯🇵 94000
+17 Pro Max 256GB Silver 🇯🇵 95000
+17 Pro Max 256GB Blue 2Sim 🇨🇳 114500 🚛
+17 Pro Max 256GB Silver 2Sim 🇨🇳 115500 🚛
+17 Pro Max 256GB Blue 🇭🇰 110000
+17 Pro Max 256GB Orange 🇭🇰 111000
+17 Pro Max 256GB Silver 🇭🇰 110400
+17 Pro Max 512GB Blue 🇯🇵 112500
+17 Pro Max 512GB Orange 🇯🇵 110300
+17 Pro Max 512GB Silver 🇯🇵 114000
+17 Pro Max 512GB Blue 🇭🇰 134000
+17 Pro Max 512GB Orange 🇭🇰 132000
+17 Pro Max 512GB Silver 🇭🇰 135000
+17 Pro Max 1TB Blue 🇯🇵 131000
+17 Pro Max 1TB Orange 🇯🇵 133000
+17 Pro Max 1TB Silver 🇯🇵 137500
+17 Pro Max 1TB Orange 🇭🇰 166500
+17 Pro Max 1TB Silver 🇭🇰 171000
+17 Pro Max 2TB Blue 🇯🇵 159000
+17 Pro Max 2TB Orange 🇯🇵 161500
+17 Pro Max 2TB Silver 🇺🇸 163500
+17 Pro Max 2TB Orange 🇭🇰 180000
+17 Pro Max 2TB Blue 🇭🇰 180000
+17 Pro Max 2TB Silver 🇭🇰 182000
+14 256 Blue ASIS 🇭🇰 - 43000 
+14 256 Purple ASIS 🇭🇰 - 43000 
+16 Pro 512 Black ASIS 🇸🇬 - 96500 
+16 Pro 512 Black ASIS 🇭🇰 - 95000 
+16 Pro 512 Black ASIS 🇸🇬 (актив) - 87000 
+16 Pro 512 White ASIS🇸🇬 - 95000 
+16 Pro 512 White ASIS 🇰🇷 (актив) - 87000 
+16 Pro 512 Natural ASIS🇸🇬 (актив) - 87000 
+16 Pro 512 Desert ASIS🇸🇬 - 95000 
+16 Pro 512 Desert ASIS🇸🇬 (актив) - 87000 
+16 Pro 1TB Black ASIS🇸🇬 - 91600 
+16 Pro 1TB White ASIS🇰🇷 - 91600 
+16 Pro 1TB Natural ASIS🇸🇬 - 91600 
+16 Pro 1TB Desert ASIS🇸🇬 - 91600 
+16 Pro Max 512 Desert ASIS 🇸🇬 - 99000 
+13 Mini 512 Midnight CPO 🇦🇪 - 43100 
+13 Mini 512 Starlight CPO 🇦🇪 - 43100 
+13 256 Midnight CPO 🇦🇪 - 38000 
+13 256 Starlight CPO 🇦🇪 - 38000 
+13 512 Midnight CPO 🇦🇪 - 42500 
+14 Pro 256 Black CPO 🇭🇰 - 60700 
+14 Pro 512 Black CPO 🇦🇪 - 63500 
+14 Pro 1TB Black CPO 🇦🇪 - 65000 
+14 Pro 1TB Silver CPO 🇦🇪 - 65500 
+14 Pro Max 256 Black CPO 🇦🇪 - 65500 
+14 Pro Max 256 Silver CPO 🇦🇪 - 65500 
+14 Pro Max 512 Black CPO 🇦🇪 - 68000 
+14 Pro Max 512 Silver CPO 🇦🇪 - 68000 
+14 Pro Max 512 Purple CPO 🇦🇪 - 68000 
+14 Pro Max 1TB Black CPO 🇦🇪 - 71500 
+14 Pro Max 1TB Silver CPO 🇦🇪 - 71500 
+14 Pro Max 1TB Purple CPO 🇦🇪 - 71500 
+13 128 Midnight 🇺🇸 - 35600 
+13 128 Midnight 🇮🇳 - 35700 
+13 128 Starlight 🇮🇳 - 35500 
+13 128 Blue 🇮🇳 - 35600 
+14 128 Midnight 🇨🇳 - 37700 
+14 128 Midnight 🇮🇳 - 37900 
+14 128 Starlight 🇮🇳 - 39600 
+14 128 Red 🇮🇳 - 36700 
+14 128 Blue 🇮🇳 - 36900 
+14 256 Midnight 🇮🇳 - 46700 
+14 256 Blue 🇮🇳 - 47200 
+14 512 Midnight 🇦🇪 - 48200 
+14 512 Red 🇦🇪 - 44500 
+14 512 Blue 🇦🇪 - 46200 
+14 512 Yellow 🇦🇪 - 44400 
+14 Plus 128 Yellow 🇦🇪 - 42200 
+14 Plus 256 Red 🇦🇪 - 46600
+14 Plus 512 Red 🇦🇪 - 50300 
+14 Plus 512 Yellow 🇦🇪 - 49900 
+15 128 Midnight 🇮🇳 - 43700 
+15 128 Pink 🇮🇳 - 43200 
+15 128 Blue 🇮🇳 - 43200 
+15 128 Green 🇮🇳 - 43300 
+15 256 Midnight 🇮🇳 - 54700 
+15 256 Pink 🇮🇳 - 54700 
+15 256 Blue 🇮🇳 - 54900 
+15 256 Green 🇮🇳 - 54300 
+15 512 Green 🇦🇪 - 61000 
+15 512 Yellow 🇦🇪 - 60500 
+15 Plus 128 Green 🇮🇳 - 46700 
+15 Plus 128 Blue 🇮🇳 - 47200 
+15 Plus 128 Yellow 🇮🇳 - 49200 
+16 128 Black 🇮🇳 - 50800 
+16 128 White 🇮🇳 - 51000 
+16 128 Pink 🇮🇳 - 50400 
+16 128 Teal 🇮🇳 - 50400 
+16 128 Ultramarine 🇮🇳 - 51800 
+16 256 Black 🇮🇳 - 59300 
+16 256 White 🇮🇳 - 60500 
+16 256 Pink 🇮🇳 - 58600 
+16 256 Teal 🇮🇳 - 58300 
+16 256 Ultramarine 🇮🇳 - 58400 
+16 512 White 🇮🇳 - 85500 
+16 Plus 128 Black 🇮🇳 - 56500 
+16 Plus 128 White 🇮🇳 - 56000 
+16 Plus 128 Pink 🇮🇳 - 55200 
+16 Plus 128 Teal 🇮🇳 - 56500 
+16 Plus 128 Ultramarine 🇮🇳 - 53900 
+16 Plus 512 Black 🇦🇪 - 79500 
+16 Plus 512 White 🇮🇳 - 78500 
+16 Plus 512 Pink 🇦🇪 - 76500 
+16 Plus 512 Teal 🇦🇪 - 79000 
+16 Plus 512 Ultramarine 🇦🇪 - 78500 
+16 Pro 128 Black 🇨🇳 - 69300 
+16 Pro 128 White 🇨🇳 - 69300 
+16 Pro 128 White 🇦🇪 - 75700 
+16 Pro 128 Natural 🇨🇳 - 69300 
+16 Pro 128 Desert 🇨🇳 - 69300 
+16 Pro 128 Desert 🇦🇪 - 80200 
+16 Pro 512 White 🇺🇸 - 98800 
+16 Pro 512 White 🇦🇪 - 100600 
+16 Pro 1TB Natural 🇦🇪 - 114000 
+16 Pro 1TB Desert 🇭🇰 - 112300 
+16 Pro 1TB Desert 🇦🇪 - 114000 
+16 Pro Max 256 Black 🇨🇳 - 91700 
+16 Pro Max 256 White 🇨🇳 - 91700 
+16 Pro Max 256 White 🇦🇪 - 94200 
+16 Pro Max 256 Natural 🇨🇳 - 93200 
+16 Pro Max 256 Desert 🇨🇳 - 90400 
+16 Pro Max 256 Desert 🇦🇪 - 91200 
+16 Pro Max 512 Black 🇭🇰 - 103300 
+16 Pro Max 512 Desert 🇺🇸 - 100900 
+16 Pro Max 512 Desert 🇦🇪 - 104000 
+16 Pro Max 1TB Black 🇭🇰 - 120300 
+16 Pro Max 1TB Black 🇦🇪 - 122300 
+16 Pro Max 1TB Desert 🇦🇪 - 122300 
+17 256 Black (eSim) - 67900 
+17 256 White (eSim) - 67500 
+17 256 Blue (eSim) - 67500 
+17 256 Sage (eSim) - 70300 
+17 256 Lavender (eSim) - 69500 
+17 256 Black (1Sim+eSim) - 73500 🚖
+17 256 White (1Sim+eSim) - 69900 
+17 256 Blue (1Sim+eSim) - 69700 
+17 256 Sage (1Sim+eSim) - 73000 
+17 256 Lavender (1Sim+eSim) - 72100 
+17 512 White (1Sim+eSim) - 93000 
+17 Air 256 Black (eSim) - 72100 
+17 Air 256 White (eSim) - 72800 
+17 Air 256 Gold (eSim) - 69900 
+17 Air 256 Blue (eSim) - 69100 
+17 Air 512 Black (eSim) - 84000 
+17 Air 512 White (eSim) - 86000 
+17 Air 512 Gold (eSim) - 80000 
+17 Air 1TB Black (eSim) - 106500 
+17 Air 1TB Gold (eSim) - 96600 
+17 Air 1TB Blue (eSim) - 94900 
+17 Pro 256 Silver (eSim) - 88800 
+17 Pro 256 Blue (eSim) - 87900 
+17 Pro 256 Orange (eSim) - 87200 
+17 Pro 512 Silver (eSim) - 107800 
+17 Pro 512 Blue (eSim) - 105500 
+17 Pro 512 Orange (eSim) - 102400 
+17 Pro 1TB Silver (eSim) - 129000 
+17 Pro 1TB Blue (eSim) - 117800 
+17 Pro 1TB Orange (eSim) - 121000 
+17 Pro 256 Silver (1Sim+eSim) - 98500 
+17 Pro 256 Blue (1Sim+eSim) - 100200 
+17 Pro 256 Orange (1Sim+eSim) - 99400 
+17 Pro 512 Silver (1Sim+eSim) - 136000 
+17 Pro 512 Blue (1Sim+eSim) - 122700 
+17 Pro 512 Orange (1Sim+eSim) - 115000 
+17 Pro 1TB Silver (1Sim+eSim) - 143000 
+17 Pro 1TB Blue (1Sim+eSim) - 143000 🚖
+17 Pro 256 Orange (2Sim) - 99200 
+17 Pro Max 256 Silver (eSim) - 95000
+17 Pro Max 256 Blue (eSim) - 94500 🚖
+17 Pro Max 256 Orange (eSim) - 94000 
+17 Pro Max 512 Blue (eSim) - 112500 
+17 Pro Max 512 Orange (eSim) - 111000 
+17 Pro Max 1TB Silver (eSim) - 137000 
+17 Pro Max 1TB Blue (eSim) - 131000 
+17 Pro Max 1TB Orange (eSim) - 132500 
+17 Pro Max 2TB Blue (eSim) - 159000 
+17 Pro Max 256 Silver (1Sim+eSim) - 110300 
+17 Pro Max 256 Blue (1Sim+eSim) - 110000 
+17 Pro Max 256 Orange (1Sim+eSim) - 111000 
+17 Pro Max 512 Silver (1Sim+eSim) - 135500 🚘
+17 Pro Max 512 Blue (1Sim+eSim) - 134000 
+17 Pro Max 1TB Silver (1Sim+eSim) - 170000 
+17 Pro Max 1TB Blue (1Sim+eSim) - 167000 🚘
+17 Pro Max 1TB Orange (1Sim+eSim) - 166000 
+17 Pro Max 2TB Blue (1Sim+eSim) - 180000 
+17 Pro Max 2TB Orange (1Sim+eSim) - 179800
+🇮🇳🇦🇪Apple iPhone 13 128 Midnight- 35.700
+🇵🇾🇮🇳Apple iPhone 13 128 Starlight- 35.500
+🇮🇳Apple iPhone 13 128 Blue- 35.600
+🇮🇳Apple iPhone 14 128 Midnight - 37.900
+🇮🇳Apple iPhone 14 128 Starlight - 39.600 
+🇪🇺Apple iPhone 14 128 Yellow - 37.700
+🇪🇺Apple iPhone 14 256 Midnight - 46.700
+🇮🇳Apple iPhone 15 128 Black - 43.700
+🇮🇳Apple iPhone 15 128 Blue - 43.200
+🇮🇳Apple iPhone 15 128 Pink - 43.200
+🇮🇳Apple iPhone 15 256 Black - 55.000
+🇮🇳Apple iPhone 15 256 Blue - 55.400
+🇮🇳Apple iPhone 15 256 Pink - 54.800
+🇮🇳Apple iPhone 16e 128 Black - 47.500 
+🇮🇳Apple iPhone 16e 256 White - 54.500 
+🇮🇳Apple iPhone 16 128 Black - 51.000 
+🇮🇳Apple iPhone 16 128 White - 50.800
+🇮🇳Apple iPhone 16 128 Pink - 50.400
+🇮🇳Apple iPhone 16 128 Teal - 50.400
+🇮🇳Apple iPhone 16 128 Ultramarine - 52.000 
+🇮🇳Apple iPhone 16 256 Black - 60.000
+🇮🇳Apple iPhone 16 256 Pink - 58.600 
+🇮🇳Apple iPhone 16 256 Teal - 58.300 
+🇮🇳Apple iPhone 16 256 Ultramarine - 58.400
+🇮🇳Apple iPhone 16 Plus 128 Ultramarine - 54.500
+🇮🇳Apple iPhone 16 Plus 128 Black - 57.000
+🇧🇷Apple iPhone 16 Pro 128 White  - 75.700
+🇮🇳Apple iPhone 16 Pro 512 Desert  - 108.000
+🇮🇳Apple iPhone 16 Pro Max 256 Desert  - 91200
+🇮🇳Apple iPhone 16 Pro Max 256 White  - 94.200
+🇮🇳Apple iPhone 16 Pro Max 512 White  - 116.000
+🇮🇳Apple iPhone 16 Pro Max 512 Black  - 111.000
+🇦🇪Apple iPhone 16 Pro Max 512 Desert  - 104.000
+🇮🇳Apple iPhone 17 256 Black - 73.500
+🇮🇳Apple iPhone 17 256 White - 70.000
+🇮🇳Apple iPhone 17 256 Sage - 73.000
+🇮🇳Apple iPhone 17 256 Lavender - 72.200
+🇮🇳Apple iPhone 17 256 Mist Blue - 69.800
+🇯🇵Apple iPhone 17 Pro 256 Cosmic Orange - 87.300
+🇯🇵Apple iPhone 17 Pro 256 Deep Blue - 88.000
+🇰🇷Apple iPhone 17 Pro 256 Deep Blue - 100.500
+🇯🇵Apple iPhone 17 Pro 256 Silver - 88.900
+🇯🇵Apple iPhone 17 Pro 512 Deep Blue - 105.500
+🇮🇳Apple iPhone 17 Pro 512 Cosmic Orange - 115.200
+🇯🇵Apple iPhone 17 Pro 512 Cosmic Orange - 102.500
+🇯🇵Apple iPhone 17 Pro 512 Silver - 108.000
+🇭🇰🇪🇺Apple iPhone 17 Pro Max 256 Cosmic Orange - 111.200
+🇯🇵Apple iPhone 17 Pro Max 256 Cosmic Orange - 94.000
+🇭🇰Apple iPhone 17 Pro Max 256 Deep Blue - 110.500  
+🇯🇵Apple iPhone 17 Pro Max 256 Deep Blue - 94.000  
+🇪🇺Apple iPhone 17 Pro Max 256 Silver - 110.500  
+🇯🇵Apple iPhone 17 Pro Max 256 Silver - 95.000  
+🇭🇰Apple iPhone 17 Pro Max 512 Cosmic Orange - 132.000 
+🇯🇵Apple iPhone 17 Pro Max 512 Cosmic Orange - 110.400 
+🇭🇰Apple iPhone 17 Pro Max 512 Deep Blue - 134.000
+🇯🇵Apple iPhone 17 Pro Max 512 Deep Blue - 112.500 
+🇯🇵Apple iPhone 17 Pro Max 512 Silver - 114.000
+🇭🇰Apple iPhone 17 Pro Max 1TB Silver - 171.000🚕
+🇯🇵Apple iPhone 17 Pro Max 1TB Cosmic Orange - 133.000
+🇭🇰Apple iPhone 17 Pro Max 2TB Blue - 180.000
