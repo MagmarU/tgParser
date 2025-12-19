@@ -1,5 +1,296 @@
 [
   {
+    "original": "SE2 40 Midnight S/M (2024) -17500🇺🇸",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Midnight S/M",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 17500
+  },
+  {
+    "original": "SE2 40 Midnight Loop (2024) -17500🇮🇳",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Midnight Loop",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 17500
+  },
+  {
+    "original": "SE2 40 Silver S/M (2024) -18000🇺🇸",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Silver S/M",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 18000
+  },
+  {
+    "original": "SE2 40 Silver M/L (2024) -17500🇮🇳",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Silver M/L",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 17500
+  },
+  {
+    "original": "SE2 40 Silver Loop (2024) - 17500🇸🇬",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Silver Loop",
+    "countryflag": [
+      "🇸🇬"
+    ],
+    "price": 17500
+  },
+  {
+    "original": "SE2 40 Starlight S/M (2024) -16500🇺🇸",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Starlight S/M",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 16500
+  },
+  {
+    "original": "SE2 40 Starlight  Loop (2024) -18000🇸🇬",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Starlight Loop",
+    "countryflag": [
+      "🇸🇬"
+    ],
+    "price": 18000
+  },
+  {
+    "original": "SE2 44 Midnight S/M (2024) -18500🇮🇳",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Midnight S/M",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 18500
+  },
+  {
+    "original": "SE2 44 Midnight M/L (2024) -17800🇮🇳",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Midnight M/L",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 17800
+  },
+  {
+    "original": "SE2 44 Midnight M/L (2024) -18000🇺🇸",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Midnight M/L",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 18000
+  },
+  {
+    "original": "SE2 44 Midnight Loop (2024) -19000🇺🇸",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Midnight Loop",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 19000
+  },
+  {
+    "original": "SE2 44 Silver M/L (2024) -18000🇮🇳",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Silver M/L",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 18000
+  },
+  {
+    "original": "SE2 44 Silver Loop (2024) -18500🇮🇳",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Silver Loop",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 18500
+  },
+  {
+    "original": "SE2 44 Starlight M/L (2024) -19000🇺🇸",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Starlight M/L",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 19000
+  },
+  {
+    "original": "SE2 44 Starlight Loop (2024) -18500🇺🇸",
+    "model": "iPhone SE2",
+    "storage": "44",
+    "color": "Starlight Loop",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 18500
+  },
+  {
+    "original": "SE3 40 Starlight S/M -19800🇺🇸",
+    "model": "iPhone SE3",
+    "storage": "40",
+    "color": "Starlight S/M",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 19800
+  },
+  {
+    "original": "SE3 40 Starlight M/L -21000🇦🇪",
+    "model": "iPhone SE3",
+    "storage": "40",
+    "color": "Starlight M/L",
+    "countryflag": [
+      "🇦🇪"
+    ],
+    "price": 21000
+  },
+  {
+    "original": "SE3 44 Midnight S/M -23500🇦🇺",
+    "model": "iPhone SE3",
+    "storage": "44",
+    "color": "Midnight S/M",
+    "countryflag": [
+      "🇦🇺"
+    ],
+    "price": 23500
+  },
+  {
+    "original": "SE3 44 Midnight M/L -23500🇦🇺",
+    "model": "iPhone SE3",
+    "storage": "44",
+    "color": "Midnight M/L",
+    "countryflag": [
+      "🇦🇺"
+    ],
+    "price": 23500
+  },
+  {
+    "original": "SE3 44 Starlight M/L -22500🇺🇸",
+    "model": "iPhone SE3",
+    "storage": "44",
+    "color": "Starlight M/L",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 22500
+  },
+  {
+    "original": "SE3 64 Midnight - 25500🇺🇸",
+    "model": "iPhone SE3",
+    "storage": "64",
+    "color": "Midnight",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 25500
+  },
+  {
+    "original": "SE3 64 Red - 24500🇪🇺",
+    "model": "iPhone SE3",
+    "storage": "64",
+    "color": "Red",
+    "countryflag": [
+      "🇪🇺"
+    ],
+    "price": 24500
+  },
+  {
+    "original": "SE3 64 Starlight - 26000🇹🇭🇪🇺",
+    "model": "iPhone SE3",
+    "storage": "64",
+    "color": "Starlight",
+    "countryflag": [
+      "🇹🇭",
+      "🇪🇺"
+    ],
+    "price": 26000
+  },
+  {
+    "original": "SE3 128 Midnight - 28000🇧🇷",
+    "model": "iPhone SE3",
+    "storage": "128",
+    "color": "Midnight",
+    "countryflag": [
+      "🇧🇷"
+    ],
+    "price": 28000
+  },
+  {
+    "original": "SE3 128 Red - 28500🇦🇷",
+    "model": "iPhone SE3",
+    "storage": "128",
+    "color": "Red",
+    "countryflag": [
+      "🇦🇷"
+    ],
+    "price": 28500
+  },
+  {
+    "original": "SE3 128 Starlight - 30000🇦🇪",
+    "model": "iPhone SE3",
+    "storage": "128",
+    "color": "Starlight",
+    "countryflag": [
+      "🇦🇪"
+    ],
+    "price": 30000
+  },
+  {
+    "original": "SE3 256 Midnight - 34000🇦🇷",
+    "model": "iPhone SE3",
+    "storage": "256",
+    "color": "Midnight",
+    "countryflag": [
+      "🇦🇷"
+    ],
+    "price": 34000
+  },
+  {
+    "original": "SE3 256 Red - 34000🇦🇷",
+    "model": "iPhone SE3",
+    "storage": "256",
+    "color": "Red",
+    "countryflag": [
+      "🇦🇷"
+    ],
+    "price": 34000
+  },
+  {
+    "original": "SE3 256 Starlight - 34000🇹🇭",
+    "model": "iPhone SE3",
+    "storage": "256",
+    "color": "Starlight",
+    "countryflag": [
+      "🇹🇭"
+    ],
+    "price": 34000
+  },
+  {
     "original": "14 256 Midnight - 48000🇦🇪🇮🇳",
     "model": "iPhone 14",
     "storage": "256",
@@ -484,7 +775,7 @@
     "original": "15 Pro 1Tb Black - 103000🇦🇪",
     "model": "iPhone 15",
     "series": "Pro",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Black",
     "countryflag": [
       "🇦🇪"
@@ -495,7 +786,7 @@
     "original": "15 Pro 1Tb White - 103000🇦🇪",
     "model": "iPhone 15",
     "series": "Pro",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "White",
     "countryflag": [
       "🇦🇪"
@@ -506,7 +797,7 @@
     "original": "15 Pro 1Tb Blue - 102000🇦🇪",
     "model": "iPhone 15",
     "series": "Pro",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Blue",
     "countryflag": [
       "🇦🇪"
@@ -517,7 +808,7 @@
     "original": "15 Pro 1Tb Natural - 103000🇦🇪",
     "model": "iPhone 15",
     "series": "Pro",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Natural",
     "countryflag": [
       "🇦🇪"
@@ -817,193 +1108,6 @@
     "price": 60000
   },
   {
-    "original": "16Plus 128 Pink -            56000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Plus",
-    "storage": "128",
-    "color": "Pink",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 56000
-  },
-  {
-    "original": "16Plus 128 Teal -            56000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Plus",
-    "storage": "128",
-    "color": "Teal",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 56000
-  },
-  {
-    "original": "16Plus 128 Ultramarine-56000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Plus",
-    "storage": "128",
-    "color": "Ultramarine",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 56000
-  },
-  {
-    "original": "16Pro 128 Black -         70000🇨🇳2SIm.",
-    "model": "iPhone 16",
-    "series": "Pro",
-    "storage": "128",
-    "color": "Black 700002SIm",
-    "countryflag": [
-      "🇨🇳"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "16Pro 128 Desert -       70000🇨🇳2Sim.",
-    "model": "iPhone 16",
-    "series": "Pro",
-    "storage": "128",
-    "color": "Desert 700002Sim",
-    "countryflag": [
-      "🇨🇳"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "16Pro 128 Natural -      70000🇨🇳2Sim.",
-    "model": "iPhone 16",
-    "series": "Pro",
-    "storage": "128",
-    "color": "Natural 700002Sim",
-    "countryflag": [
-      "🇨🇳"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "16Pro 128 White -         70000🇨🇳2SIm.",
-    "model": "iPhone 16",
-    "series": "Pro",
-    "storage": "128",
-    "color": "White 700002SIm",
-    "countryflag": [
-      "🇨🇳"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "16Pro 128 White -         76000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Pro",
-    "storage": "128",
-    "color": "White",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 76000
-  },
-  {
-    "original": "16Pro 256 Desert -       92000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Pro",
-    "storage": "256",
-    "color": "Desert",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 92000
-  },
-  {
-    "original": "16Pro 256 Natural -      98000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Pro",
-    "storage": "256",
-    "color": "Natural",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 98000
-  },
-  {
-    "original": "16Pro Max 256 Black -   92500🇨🇳2Sim.",
-    "model": "iPhone 16",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Black 925002Sim",
-    "countryflag": [
-      "🇨🇳"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "16Pro Max 256 Black - 100000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Black",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 100000
-  },
-  {
-    "original": "16Pro Max 256 Desert - 92000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Desert",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 92000
-  },
-  {
-    "original": "16Pro Max 256 Natura- 99000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Natura",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 99000
-  },
-  {
-    "original": "16Pro Max 256 White -   95000🇮🇳.",
-    "model": "iPhone 16",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "White",
-    "countryflag": [
-      "🇮🇳"
-    ],
-    "price": 95000
-  },
-  {
-    "original": "16Pro Max 512 Black -     108000🇦🇪.",
-    "model": "iPhone 16",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Black",
-    "countryflag": [
-      "🇦🇪"
-    ],
-    "price": 108000
-  },
-  {
-    "original": "16Pro Max 512 Desert -   104500🇦🇪.",
-    "model": "iPhone 16",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Desert",
-    "countryflag": [
-      "🇦🇪"
-    ],
-    "price": 104500
-  },
-  {
     "original": "17 256 Black -       71500🇮🇳1SIM.",
     "model": "iPhone 17",
     "storage": "256",
@@ -1162,303 +1266,6 @@
     "series": "Air",
     "storage": "1TB",
     "color": "Gold 93000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 256 Orange - 87500🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "256",
-    "color": "Orange 87500eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 256 Silver -     92500🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "256",
-    "color": "Silver 92500eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 256 Blue -       92500🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "256",
-    "color": "Blue 92500eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 256 Blue -      103000🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "256",
-    "color": "Blue 1030001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 512 Orange - 103500🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "512",
-    "color": "Orange 103500eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 512 Orange -  118000🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "512",
-    "color": "Orange 1180001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 512 Silver -     110000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "512",
-    "color": "Silver 110000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 512 Blue  -      108000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "512",
-    "color": "Blue 108000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 512 Blue  -      126000🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "512",
-    "color": "Blue 1260001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 1TB Orange -  120500🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "1TB",
-    "color": "Orange 120500eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro 1TB Blue -        120000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro",
-    "storage": "1TB",
-    "color": "Blue 120000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 256 Orange-95000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Orange 95000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 256 Silver -   95000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Silver 95000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 256 Silver -  113500🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Silver 1135001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 256 Blue -     95000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Blue 95000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 256 Blue -     113500🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "256",
-    "color": "Blue 1135001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 512 Orange-112000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Orange 112000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 512 Orange-133000🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Orange 1330001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 512 Silver  - 140000🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Silver 1400001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 512 Silver  -  115000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Silver 115000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 512 Blue -     113000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Blue 113000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 512 Blue -     133000🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "512",
-    "color": "Blue 1330001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 1TB Orange-134500🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "1TB",
-    "color": "Orange 134500eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 1TB Orange-168000🇭🇰1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "1TB",
-    "color": "Orange 1680001SIM",
-    "countryflag": [
-      "🇭🇰"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 1TB Blue -     132000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "1TB",
-    "color": "Blue 132000eSim",
-    "countryflag": [
-      "🇯🇵"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 1TB Blue -     165000🇰🇷1SIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "1TB",
-    "color": "Blue 1650001SIM",
-    "countryflag": [
-      "🇰🇷"
-    ],
-    "price_parse": null
-  },
-  {
-    "original": "17Pro Max 1TB Silver -   136000🇯🇵eSIM.",
-    "model": "iPhone 17",
-    "series": "Pro Max",
-    "storage": "1TB",
-    "color": "Silver 136000eSim",
     "countryflag": [
       "🇯🇵"
     ],
@@ -1626,7 +1433,7 @@
     "original": "16 Pro Max 1Tb Black 🇺🇸 E-sim актив — 110000",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -1638,7 +1445,7 @@
     "original": "16 Pro Max 1Tb Black 🇯🇵 — 126000",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Black",
     "countryflag": [
       "🇯🇵"
@@ -1649,7 +1456,7 @@
     "original": "16 Pro Max 1Tb Desert 🇰🇷 актив — 123000",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Desert",
     "countryflag": [
       "🇰🇷"
@@ -1727,7 +1534,7 @@
     "original": "17 Pro Max 1Tb Orange 🇰🇷🇭🇰 — 166000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Orange",
     "countryflag": [
       "🇰🇷",
@@ -1739,7 +1546,7 @@
     "original": "17 Pro Max 2Tb Blue 🇰🇷(мятая 📦)  — 179000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "2Tb",
+    "storage": "2TB",
     "color": "Blue",
     "countryflag": [
       "🇰🇷"
@@ -1750,7 +1557,7 @@
     "original": "17 Pro Max 2Tb Blue 🇰🇷🇭🇰 — 181000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "2Tb",
+    "storage": "2TB",
     "color": "Blue",
     "countryflag": [
       "🇰🇷",
@@ -1759,9 +1566,42 @@
     "price": 181000
   },
   {
+    "original": "SE 3 128GB Black 🇦🇪🇪🇺 27500",
+    "model": "iPhone SE3",
+    "storage": "128",
+    "color": "Black",
+    "countryflag": [
+      "🇦🇪",
+      "🇪🇺"
+    ],
+    "price": 27500
+  },
+  {
+    "original": "SE 3 256GB Black 🇦🇪🇪🇺 32000",
+    "model": "iPhone SE3",
+    "storage": "256",
+    "color": "Black",
+    "countryflag": [
+      "🇦🇪",
+      "🇪🇺"
+    ],
+    "price": 32000
+  },
+  {
+    "original": "SE 3 256GB White 🇦🇪🇪🇺 32000",
+    "model": "iPhone SE3",
+    "storage": "256",
+    "color": "White",
+    "countryflag": [
+      "🇦🇪",
+      "🇪🇺"
+    ],
+    "price": 32000
+  },
+  {
     "original": "13 128GB Midnight 🇮🇳 35700",
     "model": "iPhone 13",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Midnight",
     "countryflag": [
       "🇮🇳"
@@ -1771,7 +1611,7 @@
   {
     "original": "13 128GB Starlight 🇮🇳 35500",
     "model": "iPhone 13",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Starlight",
     "countryflag": [
       "🇮🇳"
@@ -1781,7 +1621,7 @@
   {
     "original": "13 128GB Blue 🇮🇳 35600",
     "model": "iPhone 13",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -1792,7 +1632,7 @@
     "original": "13 Pro 128GB Graphite 🇯🇵 66000",
     "model": "iPhone 13",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Graphite",
     "countryflag": [
       "🇯🇵"
@@ -1803,7 +1643,7 @@
     "original": "13 Pro Max 128GB Gold 🇯🇵 69900",
     "model": "iPhone 13",
     "series": "Pro Max",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Gold",
     "countryflag": [
       "🇯🇵"
@@ -1814,7 +1654,7 @@
     "original": "13 Pro Max 128GB Silver 🇯🇵 69900",
     "model": "iPhone 13",
     "series": "Pro Max",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Silver",
     "countryflag": [
       "🇯🇵"
@@ -1824,7 +1664,7 @@
   {
     "original": "14 128GB Midnight 2Sim 🇨🇳 37700",
     "model": "iPhone 14",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Midnight",
     "countryflag": [
       "🇨🇳"
@@ -1835,7 +1675,7 @@
   {
     "original": "14 128GB Purple 2Sim 🇨🇳 37800",
     "model": "iPhone 14",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Purple",
     "countryflag": [
       "🇨🇳"
@@ -1846,7 +1686,7 @@
   {
     "original": "14 128GB Midnight 🇮🇳 37900",
     "model": "iPhone 14",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Midnight",
     "countryflag": [
       "🇮🇳"
@@ -1856,7 +1696,7 @@
   {
     "original": "14 128GB Starlight 🇮🇳 39600",
     "model": "iPhone 14",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Starlight",
     "countryflag": [
       "🇮🇳"
@@ -1866,7 +1706,7 @@
   {
     "original": "14 128GB Blue 🇮🇳 37000",
     "model": "iPhone 14",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -1876,7 +1716,7 @@
   {
     "original": "14 128GB Red 🇮🇳 36700",
     "model": "iPhone 14",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Red",
     "countryflag": [
       "🇮🇳"
@@ -1886,7 +1726,7 @@
   {
     "original": "14 128GB Yellow 🇮🇳 37700",
     "model": "iPhone 14",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Yellow",
     "countryflag": [
       "🇮🇳"
@@ -1896,7 +1736,7 @@
   {
     "original": "14 256GB Midnight 🇮🇳 46700",
     "model": "iPhone 14",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Midnight",
     "countryflag": [
       "🇮🇳"
@@ -1906,7 +1746,7 @@
   {
     "original": "14 256GB Blue 🇮🇳 47200",
     "model": "iPhone 14",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -1916,7 +1756,7 @@
   {
     "original": "14 512GB Midnight 🇮🇳 48200",
     "model": "iPhone 14",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Midnight",
     "countryflag": [
       "🇮🇳"
@@ -1926,7 +1766,7 @@
   {
     "original": "14 512GB Starlight 🇮🇳 51000",
     "model": "iPhone 14",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Starlight",
     "countryflag": [
       "🇮🇳"
@@ -1936,7 +1776,7 @@
   {
     "original": "14 512GB Blue 🇮🇳 46200",
     "model": "iPhone 14",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -1946,7 +1786,7 @@
   {
     "original": "14 512GB Purple 🇮🇳 48200",
     "model": "iPhone 14",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Purple",
     "countryflag": [
       "🇮🇳"
@@ -1956,7 +1796,7 @@
   {
     "original": "14 512GB Red 🇮🇳 45600",
     "model": "iPhone 14",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Red",
     "countryflag": [
       "🇮🇳"
@@ -1966,7 +1806,7 @@
   {
     "original": "14 512GB Yellow 🇮🇳 44400",
     "model": "iPhone 14",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Yellow",
     "countryflag": [
       "🇮🇳"
@@ -1977,7 +1817,7 @@
     "original": "14 Plus 128GB Yellow 🇮🇳 42300",
     "model": "iPhone 14",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Yellow",
     "countryflag": [
       "🇮🇳"
@@ -1988,7 +1828,7 @@
     "original": "14 Plus 256GB Red 🇦🇪 46700",
     "model": "iPhone 14",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Red",
     "countryflag": [
       "🇦🇪"
@@ -1999,7 +1839,7 @@
     "original": "14 Plus 256GB Yellow 🇮🇳 52100",
     "model": "iPhone 14",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Yellow",
     "countryflag": [
       "🇮🇳"
@@ -2010,7 +1850,7 @@
     "original": "14 Plus 512GB Starlight 🇮🇳 57400",
     "model": "iPhone 14",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Starlight",
     "countryflag": [
       "🇮🇳"
@@ -2021,7 +1861,7 @@
     "original": "14 Plus 512GB Red 🇮🇳 50300",
     "model": "iPhone 14",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Red",
     "countryflag": [
       "🇮🇳"
@@ -2032,7 +1872,7 @@
     "original": "14 Plus 512GB Yellow 🇮🇳 49800",
     "model": "iPhone 14",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Yellow",
     "countryflag": [
       "🇮🇳"
@@ -2043,7 +1883,7 @@
     "original": "14 Pro Max 256GB Space Black 🇦🇪🇪🇺 83700",
     "model": "iPhone 14",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Space Black",
     "countryflag": [
       "🇦🇪",
@@ -2054,7 +1894,7 @@
   {
     "original": "15 128GB Black 🇺🇸 42000",
     "model": "iPhone 15",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -2064,7 +1904,7 @@
   {
     "original": "15 512GB Black 🇺🇸 58500",
     "model": "iPhone 15",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -2074,7 +1914,7 @@
   {
     "original": "15 128GB Black 🇮🇳 43700 🚛",
     "model": "iPhone 15",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2084,7 +1924,7 @@
   {
     "original": "15 128GB Black 🇮🇳 43700",
     "model": "iPhone 15",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2094,7 +1934,7 @@
   {
     "original": "15 128GB Blue 🇮🇳 43200",
     "model": "iPhone 15",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -2104,7 +1944,7 @@
   {
     "original": "15 128GB Pink 🇮🇳 43200",
     "model": "iPhone 15",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2114,7 +1954,7 @@
   {
     "original": "15 128GB Green 🇮🇳 43300",
     "model": "iPhone 15",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Green",
     "countryflag": [
       "🇮🇳"
@@ -2124,7 +1964,7 @@
   {
     "original": "15 256GB Black 🇮🇳 55000",
     "model": "iPhone 15",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2134,7 +1974,7 @@
   {
     "original": "15 256GB Blue 🇮🇳 55400 🚛",
     "model": "iPhone 15",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -2144,7 +1984,7 @@
   {
     "original": "15 256GB Blue 🇮🇳 55400",
     "model": "iPhone 15",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -2154,7 +1994,7 @@
   {
     "original": "15 256GB Pink 🇮🇳 54700",
     "model": "iPhone 15",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2164,7 +2004,7 @@
   {
     "original": "15 256GB Green 🇮🇳 53900",
     "model": "iPhone 15",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Green",
     "countryflag": [
       "🇮🇳"
@@ -2174,7 +2014,7 @@
   {
     "original": "15 512GB Blue 🇮🇳 64500",
     "model": "iPhone 15",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -2184,7 +2024,7 @@
   {
     "original": "15 512GB Green 🇮🇳 61500",
     "model": "iPhone 15",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Green",
     "countryflag": [
       "🇮🇳"
@@ -2194,7 +2034,7 @@
   {
     "original": "15 512GB Pink 🇮🇳 64500",
     "model": "iPhone 15",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2204,7 +2044,7 @@
   {
     "original": "15 512GB Yellow 🇦🇪🇪🇺 60500",
     "model": "iPhone 15",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Yellow",
     "countryflag": [
       "🇦🇪",
@@ -2216,7 +2056,7 @@
     "original": "15 Plus 128GB Black 🇮🇳 47500",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2227,7 +2067,7 @@
     "original": "15 Plus 128GB Blue 🇮🇳 47200",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -2238,7 +2078,7 @@
     "original": "15 Plus 128GB Green 🇮🇳 46700",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Green",
     "countryflag": [
       "🇮🇳"
@@ -2249,7 +2089,7 @@
     "original": "15 Plus 128GB Pink 🇮🇳 50500",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2260,7 +2100,7 @@
     "original": "15 Plus 128GB Yellow 🇮🇳 49300",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Yellow",
     "countryflag": [
       "🇮🇳"
@@ -2271,7 +2111,7 @@
     "original": "15 Plus 256GB Black 🇮🇳 65500 🚛",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2282,7 +2122,7 @@
     "original": "15 Plus 256GB Blue 🇮🇳 65000",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -2293,7 +2133,7 @@
     "original": "15 Plus 256GB Green 🇮🇳 61500",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Green",
     "countryflag": [
       "🇮🇳"
@@ -2304,7 +2144,7 @@
     "original": "15 Plus 256GB Green 🇮🇳 61500 🚛",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Green",
     "countryflag": [
       "🇮🇳"
@@ -2315,7 +2155,7 @@
     "original": "15 Plus 256GB Pink 🇮🇳 62000",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2326,7 +2166,7 @@
     "original": "15 Plus 512GB Black 🇮🇳 67500",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2337,7 +2177,7 @@
     "original": "15 Plus 512GB Blue 🇮🇳 65000",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -2348,7 +2188,7 @@
     "original": "15 Plus 512GB Green 🇦🇪 64900",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Green",
     "countryflag": [
       "🇦🇪"
@@ -2359,7 +2199,7 @@
     "original": "15 Plus 512GB Green 🇦🇪 64900 🚛",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Green",
     "countryflag": [
       "🇦🇪"
@@ -2370,7 +2210,7 @@
     "original": "15 Plus 512GB Pink 🇮🇳 65900",
     "model": "iPhone 15",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2381,7 +2221,7 @@
     "original": "15 Pro 128GB Black 🇦🇪 79500",
     "model": "iPhone 15",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇦🇪"
@@ -2392,7 +2232,7 @@
     "original": "15 Pro 512GB White 🇦🇪🇪🇺 98500",
     "model": "iPhone 15",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇦🇪",
@@ -2416,7 +2256,7 @@
     "original": "15 Pro Max 256GB Natural 🇦🇪🇪🇺 90900",
     "model": "iPhone 15",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Natural",
     "countryflag": [
       "🇦🇪",
@@ -2428,7 +2268,7 @@
     "original": "15 Pro Max 512GB Natural 🇰🇷 103000",
     "model": "iPhone 15",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Natural",
     "countryflag": [
       "🇰🇷"
@@ -2461,8 +2301,8 @@
   },
   {
     "original": "16e 128GB Black 🇺🇸 40000",
-    "model": "iPhone 16e",
-    "storage": "128GB",
+    "model": "iPhone 16E",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -2471,8 +2311,8 @@
   },
   {
     "original": "16e 128GB Black 🇮🇳 47500",
-    "model": "iPhone 16e",
-    "storage": "128GB",
+    "model": "iPhone 16E",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2481,8 +2321,8 @@
   },
   {
     "original": "16e 128GB White 🇮🇳 44500",
-    "model": "iPhone 16e",
-    "storage": "128GB",
+    "model": "iPhone 16E",
+    "storage": "128",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2491,8 +2331,8 @@
   },
   {
     "original": "16e 128GB White 🇮🇳 44500 🚛",
-    "model": "iPhone 16e",
-    "storage": "128GB",
+    "model": "iPhone 16E",
+    "storage": "128",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2501,8 +2341,8 @@
   },
   {
     "original": "16e 256GB White 🇮🇳 ACT 48500",
-    "model": "iPhone 16e",
-    "storage": "256GB",
+    "model": "iPhone 16E",
+    "storage": "256",
     "color": "White ACT",
     "countryflag": [
       "🇮🇳"
@@ -2511,8 +2351,8 @@
   },
   {
     "original": "16e 256GB Black 🇮🇳 54500",
-    "model": "iPhone 16e",
-    "storage": "256GB",
+    "model": "iPhone 16E",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2521,8 +2361,8 @@
   },
   {
     "original": "16e 256GB White 🇮🇳 54800",
-    "model": "iPhone 16e",
-    "storage": "256GB",
+    "model": "iPhone 16E",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2531,8 +2371,8 @@
   },
   {
     "original": "16e 512GB Black 🇮🇳 54900",
-    "model": "iPhone 16e",
-    "storage": "512GB",
+    "model": "iPhone 16E",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2541,8 +2381,8 @@
   },
   {
     "original": "16e 512GB White 🇮🇳 54100",
-    "model": "iPhone 16e",
-    "storage": "512GB",
+    "model": "iPhone 16E",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2551,8 +2391,8 @@
   },
   {
     "original": "16e 512GB White 🇮🇳 54100 🚛",
-    "model": "iPhone 16e",
-    "storage": "512GB",
+    "model": "iPhone 16E",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2562,7 +2402,7 @@
   {
     "original": "16 128GB Black 🇮🇳 50800",
     "model": "iPhone 16",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2572,7 +2412,7 @@
   {
     "original": "16 128GB Pink 🇮🇳 50400",
     "model": "iPhone 16",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2582,7 +2422,7 @@
   {
     "original": "16 128GB White 🇮🇳 50800",
     "model": "iPhone 16",
-    "storage": "128GB",
+    "storage": "128",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2592,7 +2432,7 @@
   {
     "original": "16 128GB Teal 🇮🇳 50400",
     "model": "iPhone 16",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Teal",
     "countryflag": [
       "🇮🇳"
@@ -2602,7 +2442,7 @@
   {
     "original": "16 128GB Ultramarine 🇮🇳 52000",
     "model": "iPhone 16",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Ultramarine",
     "countryflag": [
       "🇮🇳"
@@ -2612,7 +2452,7 @@
   {
     "original": "16 256GB Black 🇮🇳 59500",
     "model": "iPhone 16",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2622,7 +2462,7 @@
   {
     "original": "16 256GB Pink 🇮🇳 58600",
     "model": "iPhone 16",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2632,7 +2472,7 @@
   {
     "original": "16 256GB Teal 🇮🇳 58300",
     "model": "iPhone 16",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Teal",
     "countryflag": [
       "🇮🇳"
@@ -2642,7 +2482,7 @@
   {
     "original": "16 256GB Ultramarine 🇮🇳 58400",
     "model": "iPhone 16",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Ultramarine",
     "countryflag": [
       "🇮🇳"
@@ -2652,7 +2492,7 @@
   {
     "original": "16 256GB White 🇮🇳 60500",
     "model": "iPhone 16",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2662,7 +2502,7 @@
   {
     "original": "16 256GB White 🇮🇳 60500 🚛",
     "model": "iPhone 16",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2672,7 +2512,7 @@
   {
     "original": "16 512GB Black 🇮🇳 78000",
     "model": "iPhone 16",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2682,7 +2522,7 @@
   {
     "original": "16 512GB Pink 🇮🇳 78000",
     "model": "iPhone 16",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2692,7 +2532,7 @@
   {
     "original": "16 512GB Teal 🇮🇳 76500",
     "model": "iPhone 16",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Teal",
     "countryflag": [
       "🇮🇳"
@@ -2702,7 +2542,7 @@
   {
     "original": "16 512GB White 🇮🇳 77000",
     "model": "iPhone 16",
-    "storage": "512GB",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2713,7 +2553,7 @@
     "original": "16 Plus 128GB Black 🇮🇳 57000",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2724,7 +2564,7 @@
     "original": "16 Plus 128GB Pink 🇮🇳 55300",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2735,7 +2575,7 @@
     "original": "16 Plus 128GB Teal 🇮🇳 54900",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Teal",
     "countryflag": [
       "🇮🇳"
@@ -2746,7 +2586,7 @@
     "original": "16 Plus 128GB Ultramarine 🇮🇳 54500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Ultramarine",
     "countryflag": [
       "🇮🇳"
@@ -2757,7 +2597,7 @@
     "original": "16 Plus 128GB White 🇮🇳 55500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "128GB",
+    "storage": "128",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2768,7 +2608,7 @@
     "original": "16 Plus 256GB Pink 🇮🇳 75500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2779,7 +2619,7 @@
     "original": "16 Plus 256GB Teal 🇮🇳 75500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Teal",
     "countryflag": [
       "🇮🇳"
@@ -2790,7 +2630,7 @@
     "original": "16 Plus 512GB Black 🇮🇳 79500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2801,7 +2641,7 @@
     "original": "16 Plus 512GB Pink 🇮🇳 76500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Pink",
     "countryflag": [
       "🇮🇳"
@@ -2812,7 +2652,7 @@
     "original": "16 Plus 512GB Teal 🇯🇵 79000",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Teal",
     "countryflag": [
       "🇯🇵"
@@ -2823,7 +2663,7 @@
     "original": "16 Plus 512GB Ultramarine 🇮🇳 78500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Ultramarine",
     "countryflag": [
       "🇮🇳"
@@ -2834,7 +2674,7 @@
     "original": "16 Plus 512GB White 🇦🇪 78500",
     "model": "iPhone 16",
     "series": "Plus",
-    "storage": "512GB",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇦🇪"
@@ -2845,7 +2685,7 @@
     "original": "16 Pro 128GB Black 🇺🇸 76500 🚛",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -2856,7 +2696,7 @@
     "original": "16 Pro 128GB Black 2Sim 🇨🇳 69300",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇨🇳"
@@ -2868,7 +2708,7 @@
     "original": "16 Pro 128GB Desert 2Sim 🇨🇳 69300",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Desert",
     "countryflag": [
       "🇨🇳"
@@ -2880,7 +2720,7 @@
     "original": "16 Pro 128GB Natural 2Sim 🇨🇳 69300",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Natural",
     "countryflag": [
       "🇨🇳"
@@ -2892,7 +2732,7 @@
     "original": "16 Pro 128GB White 2Sim 🇨🇳 69300",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "White",
     "countryflag": [
       "🇨🇳"
@@ -2904,7 +2744,7 @@
     "original": "16 Pro 128GB Black 🇮🇳 89500",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2915,7 +2755,7 @@
     "original": "16 Pro 128GB Desert 🇮🇳 80200",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Desert",
     "countryflag": [
       "🇮🇳"
@@ -2926,7 +2766,7 @@
     "original": "16 Pro 128GB Natural 🇮🇳 89500",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "Natural",
     "countryflag": [
       "🇮🇳"
@@ -2937,7 +2777,7 @@
     "original": "16 Pro 128GB White 🇮🇳 75700",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "128GB",
+    "storage": "128",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -2948,7 +2788,7 @@
     "original": "16 Pro 256GB Black 🇺🇸 93500",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -2959,7 +2799,7 @@
     "original": "16 Pro 256GB Black 🇮🇳 95900",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2970,7 +2810,7 @@
     "original": "16 Pro 256GB Black 🇮🇳 95900 🚛",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -2981,7 +2821,7 @@
     "original": "16 Pro 256GB Desert 🇮🇳 93900",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Desert",
     "countryflag": [
       "🇮🇳"
@@ -2992,7 +2832,7 @@
     "original": "16 Pro 256GB Desert 🇮🇳 93900 🚛",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Desert",
     "countryflag": [
       "🇮🇳"
@@ -3003,7 +2843,7 @@
     "original": "16 Pro 256GB Natural 🇮🇳 95900",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Natural",
     "countryflag": [
       "🇮🇳"
@@ -3014,7 +2854,7 @@
     "original": "16 Pro 256GB Natural 🇮🇳 95900 🚛",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Natural",
     "countryflag": [
       "🇮🇳"
@@ -3025,7 +2865,7 @@
     "original": "16 Pro 256GB White 🇮🇳 102000",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -3036,7 +2876,7 @@
     "original": "16 Pro 512GB Desert 🇮🇳 108000",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Desert",
     "countryflag": [
       "🇮🇳"
@@ -3047,7 +2887,7 @@
     "original": "16 Pro 512GB Desert 🇮🇳 108000 🚛",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Desert",
     "countryflag": [
       "🇮🇳"
@@ -3058,7 +2898,7 @@
     "original": "16 Pro 512GB White  🇮🇳 100600",
     "model": "iPhone 16",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -3125,7 +2965,7 @@
     "original": "16 Pro Max 256GB Black 🇺🇸 94500",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -3136,7 +2976,7 @@
     "original": "16 Pro Max 256GB White 🇺🇸 89500",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇺🇸"
@@ -3147,7 +2987,7 @@
     "original": "16 Pro Max 256GB Black 🇨🇳 2Sim  91700",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇨🇳"
@@ -3159,7 +2999,7 @@
     "original": "16 Pro Max 256GB Desert 🇨🇳 2Sim 90500",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Desert",
     "countryflag": [
       "🇨🇳"
@@ -3171,7 +3011,7 @@
     "original": "16 Pro Max 256GB Natural 🇨🇳 2Sim 93200",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Natural",
     "countryflag": [
       "🇨🇳"
@@ -3183,7 +3023,7 @@
     "original": "16 Pro Max 256GB White 🇨🇳 2Sim 91700",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇨🇳"
@@ -3195,7 +3035,7 @@
     "original": "16 Pro Max 256GB Desert 🇮🇳 91200",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Desert",
     "countryflag": [
       "🇮🇳"
@@ -3206,7 +3046,7 @@
     "original": "16 Pro Max 256GB Natural 🇮🇳 100500",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Natural",
     "countryflag": [
       "🇮🇳"
@@ -3217,7 +3057,7 @@
     "original": "16 Pro Max 256GB White 🇮🇳 94400",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -3228,7 +3068,7 @@
     "original": "16 Pro Max 512GB Black 🇺🇸 106500 🚛",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇺🇸"
@@ -3239,7 +3079,7 @@
     "original": "16 Pro Max 512GB Desert 🇺🇸 103500",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Desert",
     "countryflag": [
       "🇺🇸"
@@ -3250,7 +3090,7 @@
     "original": "16 Pro Max 512GB Black 2Sim 🇭🇰 103400",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇭🇰"
@@ -3262,7 +3102,7 @@
     "original": "16 Pro Max 512GB Desert 🇮🇳 104000",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Desert",
     "countryflag": [
       "🇮🇳"
@@ -3273,7 +3113,7 @@
     "original": "16 Pro Max 512GB Natural 🇮🇳 109800 🚛",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Natural",
     "countryflag": [
       "🇮🇳"
@@ -3295,7 +3135,7 @@
     "original": "16 Pro Max 1Tb Black 🇭🇰 2sim 124500",
     "model": "iPhone 16",
     "series": "Pro Max",
-    "storage": "1Tb",
+    "storage": "1TB",
     "color": "Black",
     "countryflag": [
       "🇭🇰"
@@ -3339,7 +3179,7 @@
   {
     "original": "17 256GB Black 🇯🇵 68000",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇯🇵"
@@ -3349,7 +3189,7 @@
   {
     "original": "17 256GB Blue 🇯🇵 67500",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇯🇵"
@@ -3359,7 +3199,7 @@
   {
     "original": "17 256GB White 🇯🇵 68000",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇯🇵"
@@ -3369,7 +3209,7 @@
   {
     "original": "17 256GB White 🇯🇵 68000 🚛",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇯🇵"
@@ -3379,7 +3219,7 @@
   {
     "original": "17 256GB Lavender 🇯🇵 70000",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Lavender",
     "countryflag": [
       "🇯🇵"
@@ -3389,7 +3229,7 @@
   {
     "original": "17 256GB Sage 🇯🇵 70500",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Sage",
     "countryflag": [
       "🇯🇵"
@@ -3399,7 +3239,7 @@
   {
     "original": "17 256GB Black 🇮🇳 73500",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -3409,7 +3249,7 @@
   {
     "original": "17 256GB Blue 🇮🇳 69700",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇮🇳"
@@ -3419,7 +3259,7 @@
   {
     "original": "17 256GB White 🇮🇳 69900",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -3429,7 +3269,7 @@
   {
     "original": "17 256GB Lavender 🇮🇳 72100",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Lavender",
     "countryflag": [
       "🇮🇳"
@@ -3439,7 +3279,7 @@
   {
     "original": "17 256GB Sage 🇮🇳 73000",
     "model": "iPhone 17",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Sage",
     "countryflag": [
       "🇮🇳"
@@ -3449,7 +3289,7 @@
   {
     "original": "17 512GB Black 🇮🇳 92000",
     "model": "iPhone 17",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Black",
     "countryflag": [
       "🇮🇳"
@@ -3459,7 +3299,7 @@
   {
     "original": "17 512GB White 🇮🇳 92500",
     "model": "iPhone 17",
-    "storage": "512GB",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇮🇳"
@@ -3469,7 +3309,7 @@
   {
     "original": "17 512GB Sage 1Sim+eSim 🇮🇳 96000",
     "model": "iPhone 17",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Sage",
     "countryflag": [
       "🇮🇳"
@@ -3481,7 +3321,7 @@
     "original": "17 Air 256GB Black 🇯🇵 72100",
     "model": "iPhone 17",
     "series": "Air",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Black",
     "countryflag": [
       "🇯🇵"
@@ -3492,7 +3332,7 @@
     "original": "17 Air 256GB Blue 🇯🇵 69100",
     "model": "iPhone 17",
     "series": "Air",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇯🇵"
@@ -3503,7 +3343,7 @@
     "original": "17 Air 256GB White 🇯🇵 73000",
     "model": "iPhone 17",
     "series": "Air",
-    "storage": "256GB",
+    "storage": "256",
     "color": "White",
     "countryflag": [
       "🇯🇵"
@@ -3514,7 +3354,7 @@
     "original": "17 Air 256GB Gold 🇯🇵 69900",
     "model": "iPhone 17",
     "series": "Air",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Gold",
     "countryflag": [
       "🇯🇵"
@@ -3525,7 +3365,7 @@
     "original": "17 Air 512GB White 🇯🇵 88500",
     "model": "iPhone 17",
     "series": "Air",
-    "storage": "512GB",
+    "storage": "512",
     "color": "White",
     "countryflag": [
       "🇯🇵"
@@ -3536,7 +3376,7 @@
     "original": "17 Air 512GB Gold 🇯🇵 80000",
     "model": "iPhone 17",
     "series": "Air",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Gold",
     "countryflag": [
       "🇯🇵"
@@ -3569,7 +3409,7 @@
     "original": "17 Pro 256GB Blue 🇯🇵 88000",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇯🇵"
@@ -3580,7 +3420,7 @@
     "original": "17 Pro 256GB Blue 🇯🇵 88000 🚛",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇯🇵"
@@ -3591,7 +3431,7 @@
     "original": "17 Pro 256GB Orange 🇯🇵 87200",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Orange",
     "countryflag": [
       "🇯🇵"
@@ -3602,7 +3442,7 @@
     "original": "17 Pro 256GB Silver 🇯🇵 88800",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇯🇵"
@@ -3613,7 +3453,7 @@
     "original": "17 Pro 256GB Silver 🇯🇵 88800 🚛",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇯🇵"
@@ -3624,7 +3464,7 @@
     "original": "17 Pro 256GB Blue 2Sim 🇨🇳 103500 🚛",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇨🇳"
@@ -3636,7 +3476,7 @@
     "original": "17 Pro 256GB Orange 2Sim 🇨🇳 99200",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Orange",
     "countryflag": [
       "🇨🇳"
@@ -3648,7 +3488,7 @@
     "original": "17 Pro 256GB Orange 2Sim 🇨🇳 99200",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Orange",
     "countryflag": [
       "🇨🇳"
@@ -3660,7 +3500,7 @@
     "original": "17 Pro 256GB Silver 2Sim 🇨🇳 103500 🚛",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇨🇳"
@@ -3672,7 +3512,7 @@
     "original": "17 Pro 256GB Blue 🇭🇰 100200",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇭🇰"
@@ -3683,7 +3523,7 @@
     "original": "17 Pro 256GB Orange 🇭🇰 99400",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Orange",
     "countryflag": [
       "🇭🇰"
@@ -3694,7 +3534,7 @@
     "original": "17 Pro 256GB Silver 🇭🇰 98500",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇭🇰"
@@ -3705,7 +3545,7 @@
     "original": "17 Pro 256GB Silver 🇭🇰 98500 🚛",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇭🇰"
@@ -3716,7 +3556,7 @@
     "original": "17 Pro 512GB Blue 🇯🇵 105500",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Blue",
     "countryflag": [
       "🇯🇵"
@@ -3727,7 +3567,7 @@
     "original": "17 Pro 512GB Orange 🇯🇵 102500",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Orange",
     "countryflag": [
       "🇯🇵"
@@ -3738,7 +3578,7 @@
     "original": "17 Pro 512GB Silver 🇯🇵 108000 🚛",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Silver",
     "countryflag": [
       "🇯🇵"
@@ -3749,7 +3589,7 @@
     "original": "17 Pro 512GB Silver 🇯🇵 108000",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Silver",
     "countryflag": [
       "🇯🇵"
@@ -3760,7 +3600,7 @@
     "original": "17 Pro 512GB Blue 🇭🇰 123000",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Blue",
     "countryflag": [
       "🇭🇰"
@@ -3771,7 +3611,7 @@
     "original": "17 Pro 512GB Orange 🇭🇰 115000",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Orange",
     "countryflag": [
       "🇭🇰"
@@ -3782,7 +3622,7 @@
     "original": "17 Pro 512GB Silver 🇭🇰 137000",
     "model": "iPhone 17",
     "series": "Pro",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Silver",
     "countryflag": [
       "🇭🇰"
@@ -3859,7 +3699,7 @@
     "original": "17 Pro Max 256GB Blue 🇯🇵 94500",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇯🇵"
@@ -3870,7 +3710,7 @@
     "original": "17 Pro Max 256GB Orange 🇯🇵 94000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Orange",
     "countryflag": [
       "🇯🇵"
@@ -3881,7 +3721,7 @@
     "original": "17 Pro Max 256GB Silver 🇯🇵 95000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇯🇵"
@@ -3892,7 +3732,7 @@
     "original": "17 Pro Max 256GB Blue 2Sim 🇨🇳 114500 🚛",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇨🇳"
@@ -3904,7 +3744,7 @@
     "original": "17 Pro Max 256GB Silver 2Sim 🇨🇳 115500 🚛",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇨🇳"
@@ -3916,7 +3756,7 @@
     "original": "17 Pro Max 256GB Blue 🇭🇰 110000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Blue",
     "countryflag": [
       "🇭🇰"
@@ -3927,7 +3767,7 @@
     "original": "17 Pro Max 256GB Orange 🇭🇰 111000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Orange",
     "countryflag": [
       "🇭🇰"
@@ -3938,7 +3778,7 @@
     "original": "17 Pro Max 256GB Silver 🇭🇰 110400",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "256GB",
+    "storage": "256",
     "color": "Silver",
     "countryflag": [
       "🇭🇰"
@@ -3949,7 +3789,7 @@
     "original": "17 Pro Max 512GB Blue 🇯🇵 112500",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Blue",
     "countryflag": [
       "🇯🇵"
@@ -3960,7 +3800,7 @@
     "original": "17 Pro Max 512GB Orange 🇯🇵 110300",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Orange",
     "countryflag": [
       "🇯🇵"
@@ -3971,7 +3811,7 @@
     "original": "17 Pro Max 512GB Silver 🇯🇵 114000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Silver",
     "countryflag": [
       "🇯🇵"
@@ -3982,7 +3822,7 @@
     "original": "17 Pro Max 512GB Blue 🇭🇰 134000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Blue",
     "countryflag": [
       "🇭🇰"
@@ -3993,7 +3833,7 @@
     "original": "17 Pro Max 512GB Orange 🇭🇰 132000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Orange",
     "countryflag": [
       "🇭🇰"
@@ -4004,7 +3844,7 @@
     "original": "17 Pro Max 512GB Silver 🇭🇰 135000",
     "model": "iPhone 17",
     "series": "Pro Max",
-    "storage": "512GB",
+    "storage": "512",
     "color": "Silver",
     "countryflag": [
       "🇭🇰"
@@ -4131,6 +3971,56 @@
       "🇭🇰"
     ],
     "price": 182000
+  },
+  {
+    "original": "SE2 40 Black SB (S/M) 2024 🇺🇸 - 16800 ",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Black SB (S/M)",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 16800
+  },
+  {
+    "original": "SE2 40 Starlight SB (S/M) 2024 🇺🇸 - 16800 ",
+    "model": "iPhone SE2",
+    "storage": "40",
+    "color": "Starlight SB (S/M)",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 16800
+  },
+  {
+    "original": "SE3 40 Midnight(M/L) 2025 🇺🇸 - 21700 ",
+    "model": "iPhone SE3",
+    "storage": "40",
+    "color": "Midnight(M/L)",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 21700
+  },
+  {
+    "original": "SE3 44 Midnight(S/M) 2025 🇺🇸 - 23200 ",
+    "model": "iPhone SE3",
+    "storage": "44",
+    "color": "Midnight(S/M)",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 23200
+  },
+  {
+    "original": "SE3 44 Starlight(M/L) 2025 🇺🇸 - 22000 ",
+    "model": "iPhone SE3",
+    "storage": "44",
+    "color": "Starlight(M/L)",
+    "countryflag": [
+      "🇺🇸"
+    ],
+    "price": 22000
   },
   {
     "original": "14 256 Blue ASIS 🇭🇰 - 43000 ",
@@ -4837,6 +4727,56 @@
       "🇮🇳"
     ],
     "price": 49200
+  },
+  {
+    "original": "16Е 128 White 🇮🇳 - 44400 ",
+    "model": "iPhone 16E",
+    "storage": "128",
+    "color": "White",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 44400
+  },
+  {
+    "original": "16Е 256 Black 🇮🇳 - 54500 ",
+    "model": "iPhone 16E",
+    "storage": "256",
+    "color": "Black",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 54500
+  },
+  {
+    "original": "16Е 256 White 🇮🇳 - 54500 ",
+    "model": "iPhone 16E",
+    "storage": "256",
+    "color": "White",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 54500
+  },
+  {
+    "original": "16Е 512 Black 🇮🇳 - 54900 ",
+    "model": "iPhone 16E",
+    "storage": "512",
+    "color": "Black",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 54900
+  },
+  {
+    "original": "16Е 512 White 🇮🇳 - 54100 ",
+    "model": "iPhone 16E",
+    "storage": "512",
+    "color": "White",
+    "countryflag": [
+      "🇮🇳"
+    ],
+    "price": 54100
   },
   {
     "original": "16 128 Black 🇮🇳 - 50800 ",
@@ -6014,7 +5954,7 @@
   },
   {
     "original": "🇮🇳Apple iPhone 16e 128 Black - 47.500 ",
-    "model": "iPhone 16e",
+    "model": "iPhone 16E",
     "storage": "128",
     "color": "Black",
     "countryflag": [
@@ -6024,7 +5964,7 @@
   },
   {
     "original": "🇮🇳Apple iPhone 16e 256 White - 54.500 ",
-    "model": "iPhone 16e",
+    "model": "iPhone 16E",
     "storage": "256",
     "color": "White",
     "countryflag": [

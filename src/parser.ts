@@ -19,35 +19,64 @@ export type ParseResult = {
 
 const PRICE_FROM_END_REGEX = /([\d.,]+)\s*$/;
 
-const COUNTRY_FLAG_REGEX = /(?:[\uD83C][\uDDE6-\uDDFF]){2}/g;
 const SIM_KEYWORDS = /\b(e?sim|1sim\+e?sim|2sim|2 sim|dual|physical|nano|1sim|e-sim|E-sim)\b/i;
 const CONDITION_KEYWORDS = /\b(CPO|ASIS|Refurbished|New|BH\s?\d+%|б\/у|новый|как новый)\b/i;
 
 const UNIVERSAL_REGEX = /^(\d+[A-Z]?)(?:\s*(Pro\s*Max|Pro|Max|Air|Mini|Plus|SE[23]?))?\s+(\d{2,4}|[A-Z0-9]+)\s+(.+)$/i;
 const EMOJI_JUNK_REGEX = /([\p{Emoji_Presentation}\p{Extended_Pictographic}])/gu;
+const COUNTRY_FLAG_REGEX = /(?:[\uD83C][\uDDE6-\uDDFF]){2}/g;
+
+
+function normalizeCyrillicE(s: string) {
+    return s.replace(/\u0415/g, "E").replace(/\u0435/g, "e");
+}
+
+function collapseModelSpaces(s: string) {
+    return s.replace(/^([A-Za-z]{1,3})\s+(\d)/, (_, a, b) => `${a}${b}`);
+}
+
+function extractModelLikePrefix(s: string): { modelRaw: string | null, rest: string } | null {
+    s = s.trim();
+
+    const seMatch = s.match(/^(SE\d?)\b[\s-]*/i);
+    if (seMatch) {
+        return { modelRaw: seMatch[1]?.toUpperCase() || null, rest: s.slice(seMatch[0].length).trim() };
+    }
+
+    const digitModelMatch = s.match(/^(\d{2,3}[A-Za-z]?|16E|16e)\b[\s-]*/i);
+    if (digitModelMatch) {
+        return { modelRaw: digitModelMatch[1]?.toUpperCase() || null, rest: s.slice(digitModelMatch[0].length).trim() };
+    }
+
+    return null;
+}
 
 function removeJunkEmoji(str: string) {
     const flags = str.match(COUNTRY_FLAG_REGEX) || [];
 
     let cleaned = str.replace(EMOJI_JUNK_REGEX, "");
+    cleaned = normalizeCyrillicE(cleaned);
+    cleaned = cleaned.replace(/e[-\s]?sim/gi, "eSim");
     cleaned = cleaned
-        .replace(/e[-\s]?sim/gi, "eSim")
         .replace(/(\d)(?:\p{RI}{2})/gu, "$1 ")
-        .replace(/(?:\p{RI}{2})(\d)/gu, " $1")
-    console.log(cleaned)
+        .replace(/(?:\p{RI}{2})(\d)/gu, " $1");
+
+    cleaned = collapseModelSpaces(cleaned);
+
+    cleaned = cleaned.replace(/\s+/g, " ").trim();
+
     return {
-        original: cleaned.trim(),
+        original: cleaned,
         flags: flags
     }
 }
-
-
 
 export function parseLine(line: string): ParsedItem | null {
     const clearLineArr = removeJunkEmoji(line);
     const cleanLine = clearLineArr.original;
 
     if (!cleanLine) return null;
+    console.log(cleanLine);
 
     const priceMatch = cleanLine.match(PRICE_FROM_END_REGEX);
     if (!priceMatch) return null;
@@ -57,10 +86,30 @@ export function parseLine(line: string): ParsedItem | null {
 
     const lineWithoutPrice = cleanLine.slice(0, priceMatch.index).replace('Apple iPhone', '').trim();
 
-    const match = lineWithoutPrice.match(UNIVERSAL_REGEX);
-    if (!match) return null;
+    // const match = lineWithoutPrice.match(UNIVERSAL_REGEX);
+    // if (!match) return null;
 
-    const [, modelRaw, seriesRaw, storageRaw, tailRaw] = match;
+    // const [, modelRaw, seriesRaw, storageRaw, tailRaw] = match;
+
+    const modelExtract = extractModelLikePrefix(lineWithoutPrice);
+    if (!modelExtract) return null;
+
+    let modelRaw = modelExtract.modelRaw;
+    let restAfterModel = modelExtract.rest;
+
+    const seriesMatch = restAfterModel.match(/^(Pro\s*Max|Pro Max|Pro|Max|Air|Mini|Plus|Plus\b)/i);
+    let seriesRaw = null;
+    if (seriesMatch) {
+        seriesRaw = seriesMatch[1]?.replace(/\s+/g, " ").trim();
+        restAfterModel = restAfterModel.slice(seriesMatch[0].length).trim();
+    }
+
+    const storageMatch = restAfterModel.match(/^(\d{2,4}GB|\d{2,4}|1TB|2TB)\b/i);
+    if (!storageMatch) {
+        return null;
+    }
+    const storageRaw = storageMatch[1]?.replace(/GB/i, "").toUpperCase();
+    let tailRaw = restAfterModel.slice(storageMatch[0].length).trim();
 
     const modelNumber = modelRaw;
     const series = seriesRaw?.trim() || null;

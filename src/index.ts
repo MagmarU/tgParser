@@ -1,5 +1,5 @@
 import fs from 'fs/promises';
-import { parseAll } from './parser';
+import { parseAll, ParsedItem } from './parser';
 
 async function main() {
 

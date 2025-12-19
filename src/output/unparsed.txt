@@ -137,26 +137,6 @@ S25 12/128 Navy -45000🇰🇿
 S25 Ultra 12/256 Gray -66500🇿🇦
 ZFold 6 12/256 Pink -83000🇰🇿
 ⌚️APPLE WATCH⌚️
-SE2 40 Midnight S/M (2024) -17500🇺🇸
-SE2 40 Midnight Loop (2024) -17500🇮🇳
-SE2 40 Silver S/M (2024) -18000🇺🇸
-SE2 40 Silver M/L (2024) -17500🇮🇳
-SE2 40 Silver Loop (2024) - 17500🇸🇬
-SE2 40 Starlight S/M (2024) -16500🇺🇸
-SE2 40 Starlight  Loop (2024) -18000🇸🇬
-SE2 44 Midnight S/M (2024) -18500🇮🇳
-SE2 44 Midnight M/L (2024) -17800🇮🇳
-SE2 44 Midnight M/L (2024) -18000🇺🇸
-SE2 44 Midnight Loop (2024) -19000🇺🇸
-SE2 44 Silver M/L (2024) -18000🇮🇳
-SE2 44 Silver Loop (2024) -18500🇮🇳
-SE2 44 Starlight M/L (2024) -19000🇺🇸
-SE2 44 Starlight Loop (2024) -18500🇺🇸
-SE3 40 Starlight S/M -19800🇺🇸
-SE3 40 Starlight M/L -21000🇦🇪
-SE3 44 Midnight S/M -23500🇦🇺
-SE3 44 Midnight M/L -23500🇦🇺
-SE3 44 Starlight M/L -22500🇺🇸
 S9 45 Midnight S/M -26000🇶🇦🇮🇳
 S9 45 Midnight M/L -26000🇶🇦🇺🇸
 S9 45 Midnight Loop -26000🇶🇦
@@ -218,15 +198,6 @@ AirPods Max (USB-C) Starlight - 45000
 AirPods Max (USB-C) Blue - 44000
 AirPods Max (USB-C) Purple - 40000
 AirPods Max (USB-C) Orange - 45000
-SE3 64 Midnight - 25500🇺🇸
-SE3 64 Red - 24500🇪🇺
-SE3 64 Starlight - 26000🇹🇭🇪🇺
-SE3 128 Midnight - 28000🇧🇷
-SE3 128 Red - 28500🇦🇷
-SE3 128 Starlight - 30000🇦🇪
-SE3 256 Midnight - 34000🇦🇷
-SE3 256 Red - 34000🇦🇷
-SE3 256 Starlight - 34000🇹🇭
 17 256 Black - 72500🇮🇳(1sim)
 17 256 White - 71000🇯🇵(e-sim)
 17 256 White - 74000🇮🇳(1sim)
@@ -390,11 +361,55 @@ Apple Magic Keyboard 13 Pro (2024) Silver- 23500🇺🇸
 🍎🍎🍎🍎🍎🍎🍎🍎
 Daily Markt, [01.12.2025 20:51]
 🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎
+16Plus 128 Pink -            56000🇮🇳.
+16Plus 128 Teal -            56000🇮🇳.
+16Plus 128 Ultramarine-56000🇮🇳.
+16Pro 128 Black -         70000🇨🇳2SIm.
+16Pro 128 Desert -       70000🇨🇳2Sim.
+16Pro 128 Natural -      70000🇨🇳2Sim.
+16Pro 128 White -         70000🇨🇳2SIm.
+16Pro 128 White -         76000🇮🇳.
+16Pro 256 Desert -       92000🇮🇳.
+16Pro 256 Natural -      98000🇮🇳.
+16Pro Max 256 Black -   92500🇨🇳2Sim.
+16Pro Max 256 Black - 100000🇮🇳.
+16Pro Max 256 Desert - 92000🇮🇳.
+16Pro Max 256 Natura- 99000🇮🇳.
+16Pro Max 256 White -   95000🇮🇳.
+16Pro Max 512 Black -     108000🇦🇪.
+16Pro Max 512 Desert -   104500🇦🇪.
  🔊ГАРАНТИЯ НА БРАК 7 ДНЕЙ  
 👁 👁 До АКТИВАЦИЙ УСТРОЙСТВА ПРОВЕРЯЙТЕ НА ЗАВОДСКОЙ БРАК
 Daily Markt, [01.12.2025 20:51]
 🍎🍎🍎🍎🍎🍎🍎
 17 Air 256 Gold -      71000🇯🇵eSIM.🏎️
+17Pro 256 Orange - 87500🇯🇵eSIM.
+17Pro 256 Silver -     92500🇯🇵eSIM.
+17Pro 256 Blue -       92500🇯🇵eSIM.
+17Pro 256 Blue -      103000🇭🇰1SIM.
+17Pro 512 Orange - 103500🇯🇵eSIM.
+17Pro 512 Orange -  118000🇭🇰1SIM.
+17Pro 512 Silver -     110000🇯🇵eSIM.
+17Pro 512 Blue  -      108000🇯🇵eSIM.
+17Pro 512 Blue  -      126000🇭🇰1SIM.
+17Pro 1TB Orange -  120500🇯🇵eSIM.
+17Pro 1TB Blue -        120000🇯🇵eSIM.
+17Pro Max 256 Orange-95000🇯🇵eSIM.
+17Pro Max 256 Silver -   95000🇯🇵eSIM.
+17Pro Max 256 Silver -  113500🇭🇰1SIM.
+17Pro Max 256 Blue -     95000🇯🇵eSIM.
+17Pro Max 256 Blue -     113500🇭🇰1SIM.
+17Pro Max 512 Orange-112000🇯🇵eSIM.
+17Pro Max 512 Orange-133000🇭🇰1SIM.
+17Pro Max 512 Silver  - 140000🇭🇰1SIM.
+17Pro Max 512 Silver  -  115000🇯🇵eSIM.
+17Pro Max 512 Blue -     113000🇯🇵eSIM.
+17Pro Max 512 Blue -     133000🇭🇰1SIM.
+17Pro Max 1TB Orange-134500🇯🇵eSIM.
+17Pro Max 1TB Orange-168000🇭🇰1SIM.
+17Pro Max 1TB Blue -     132000🇯🇵eSIM.
+17Pro Max 1TB Blue -     165000🇰🇷1SIM.
+17Pro Max 1TB Silver -   136000🇯🇵eSIM.
 🍎🍎🍎🍎🍎🍎🍎🍎🍎
 Daily Markt, [01.12.2025 20:51]
 РАЗНОЕ
@@ -910,9 +925,6 @@ MacBook MX2V3 Pro 16 Silver (M4 Max,36,1TB)2024 255000
 MacBook MDE44 Pro 14 Silver (M5, 16GB, 512GB) 2025 126500
 Daily Markt, [01.12.2025 20:51]
 SE 2023:
-SE 3 128GB Black 🇦🇪🇪🇺 27500
-SE 3 256GB Black 🇦🇪🇪🇺 32000
-SE 3 256GB White 🇦🇪🇪🇺 32000
 Daily Markt, [01.12.2025 20:51]
 13:
 Daily Markt, [01.12.2025 20:51]
@@ -1129,11 +1141,6 @@ Sony WH-1000XM5 HeadPhone Black🇯🇵 (Мятая коробка) - 18000
 (От 10шт ) - 12700 
 🎧AirPods Pro 3 - 17800 🚘
 (От 10шт ) - 17700 
-SE2 40 Black SB (S/M) 2024 🇺🇸 - 16800 
-SE2 40 Starlight SB (S/M) 2024 🇺🇸 - 16800 
-SE3 40 Midnight(M/L) 2025 🇺🇸 - 21700 
-SE3 44 Midnight(S/M) 2025 🇺🇸 - 23200 
-SE3 44 Starlight(M/L) 2025 🇺🇸 - 22000 
 S8 45 Starlight (M/L) 🇺🇸 - 17700 
 S8 45 Red 🇺🇸 - 17700 
 S9 45 Silver (S/M) 🇺🇸 - 22700 
@@ -1235,11 +1242,6 @@ Mac Mini (MU9D3) M4/16/256 Silver - 46500
 14 512 Purple 🇦🇪 - 48200 🏎️
 Daily Markt, [01.12.2025 20:51]
 15 Plus 128 Midnight 🇮🇳 - 47500 🏎️
-16Е 128 White 🇮🇳 - 44400 
-16Е 256 Black 🇮🇳 - 54500 
-16Е 256 White 🇮🇳 - 54500 
-16Е 512 Black 🇮🇳 - 54900 
-16Е 512 White 🇮🇳 - 54100 
 16 Pro 1TB White 🇦🇪 - 108300 🏎️
 Daily Markt, [01.12.2025 20:51]
 17 Pro Max 2TB Silver (1Sim+eSim) - 181500 🏎️
